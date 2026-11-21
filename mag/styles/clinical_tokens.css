@@ -1,0 +1,87 @@
+/* ==========================================================================
+   سیستم توکن‌های طراحی بالینی مجله پزشکآن (PEZESHK-ON Magazine DNA)
+   بر اساس پالت رنگی رسمی پزشکآن:
+   - تم روز (Day Mode): ۷۵٪ آبی آسمانی (#C6EEFB) | ۱۶٪ فیروزه‌ای (#5EE6ED) | ۳٪ سبز (#8EF75D) | ۳٪ قرمز (#D30E00) | ۳٪ زرد (#FBC448)
+   - تم شب (Dark Mode): ۷۵٪ سرمه‌ای (#0B3D59) | ۱۶٪ فیروزه‌ای (#4FCBD1) | ۳٪ نارنجی (#E27D2A) | ۳٪ قرمز (#D30E00) | ۳٪ زرد (#FBC448)
+   ========================================================================== */
+
+:root, [data-theme="light"] {
+  /* Canvas & Surfaces (Day Mode - 75% Light Sky Blue C6EEFB) */
+  --color-bg-base: #edf9fd;                 /* پس‌زمینه روز آرام و تنفس‌پذیر بر پایه C6EEFB */
+  --color-bg-surface-primary: #FFFFFF;      /* کارت‌های اصلی با کنتراست بالا */
+  --color-bg-surface-secondary: #c6eefb;    /* 75% آبی آسمانی C6EEFB */
+  --color-bg-surface-elevated: #FFFFFF;     /* کارت‌های پاپ‌آپ و معلق */
+  
+  /* Semantic Clinical Accents (Official Palette) */
+  --color-signal-primary: #0b3d59;          /* سرمه‌ای شاخص 0B3D59 */
+  --color-signal-primary-hover: #072130;
+  --color-signal-primary-light: #c6eefb;
+  --color-signal-cyan: #5ee6ed;             /* 16% فیروزه‌ای 5EE6ED */
+  --color-signal-success: #059669;          /* سبز بالینی با کنتراست و خوانایی بالا */
+  --color-signal-success-light: #F0FDF4;
+  --color-signal-warning: #e27d2a;          /* 3% نارنجی E27D2A */
+  --color-signal-warning-light: #FFF7ED;
+  --color-signal-yellow: #fbc448;           /* 3% زرد FBC448 */
+  --color-signal-magenta: #D30E00;          /* 3% قرمز D30E00 */
+  --color-signal-critical: #D30E00;         /* قرمز شاخص D30E00 */
+  --color-signal-critical-light: rgba(211, 14, 0, 0.12);
+  
+  /* Typography Colors */
+  --color-text-primary: #0b3d59;            /* تیترهای سرمه‌ای خوانا 0B3D59 */
+  --color-text-secondary: #1E3A4C;          /* متن بدنه با خوانایی بالا */
+  --color-text-muted: #527993;              /* متادیتا، تاریخ، دسته‌بندی */
+  --color-text-subtle: #89AABF;             /* خطوط راهنما */
+  
+  /* Borders & Shadows */
+  --color-border: rgba(11, 61, 89, 0.14);
+  --color-border-light: rgba(94, 230, 237, 0.25);
+  --shadow-sm: 0 1px 3px rgba(11, 61, 89, 0.05);
+  --shadow-md: 0 4px 16px -2px rgba(11, 61, 89, 0.08);
+  --shadow-lg: 0 10px 30px -4px rgba(11, 61, 89, 0.12);
+  --shadow-card-hover: 0 12px 28px rgba(94, 230, 237, 0.25);
+  
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+  
+  --font-main: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+[data-theme="dark"] {
+  /* Canvas & Surfaces (Dark Mode - 75% Yale Blue 0B3D59) */
+  --color-bg-base: #061c29;                 /* پس‌زمینه پایه تاریک */
+  --color-bg-surface-primary: #0b3d59;      /* 75% سرمه‌ای 0B3D59 */
+  --color-bg-surface-secondary: #082d42;    /* سطح ثانویه عمیق */
+  --color-bg-surface-elevated: #0e4c6f;     /* کارت‌های هایلایت شده */
+  
+  /* Semantic Clinical Accents (Official Palette) */
+  --color-signal-primary: #4fcbd1;          /* 16% فیروزه‌ای 4FCBD1 */
+  --color-signal-primary-hover: #3bbcc2;
+  --color-signal-primary-light: rgba(79, 203, 209, 0.16);
+  --color-signal-cyan: #4fcbd1;             /* 16% فیروزه‌ای 4FCBD1 */
+  --color-signal-success: #34D399;          /* سبز روشن و خوانا برای تم شب */
+  --color-signal-success-light: rgba(142, 247, 93, 0.14);
+  --color-signal-warning: #e27d2a;          /* 3% نارنجی E27D2A */
+  --color-signal-warning-light: rgba(226, 125, 42, 0.16);
+  --color-signal-yellow: #fbc448;           /* 3% زرد FBC448 */
+  --color-signal-magenta: #D30E00;          /* 3% قرمز D30E00 */
+  --color-signal-critical: #D30E00;
+  --color-signal-critical-light: rgba(211, 14, 0, 0.16);
+  
+  /* Typography Colors */
+  --color-text-primary: #F8FAFC;            /* تیترهای روشن و خوانا */
+  --color-text-secondary: #CBD5E1;          /* متن بدنه */
+  --color-text-muted: #94A3B8;              /* متادیتا */
+  --color-text-subtle: #64748B;
+  
+  /* Borders & Shadows */
+  --color-border: rgba(79, 203, 209, 0.18);
+  --color-border-light: rgba(79, 203, 209, 0.10);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.60);
+  --shadow-card-hover: 0 14px 32px rgba(79, 203, 209, 0.22);
+}

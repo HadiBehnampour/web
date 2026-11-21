@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" data-lock-theme="dark" dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>پزشکآن | جستجوی پزشک و نوبت آنلاین؛ نرم‌افزار مدیریت مطب و کلینیک</title>
+<meta content="پزشک خود را بر اساس نام، تخصص و شهر پیدا کنید و آنلاین نوبت بگیرید. پزشکآن برای مطب و کلینیک: نوبت‌دهی، پرونده الکترونیک، مالی و پیامک." name="description"/>
+<link href="https://pezeshk-on.ir/" rel="canonical"/>
+<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
+<!-- Favicon & PWA Manifest -->
+  <!-- Performance Resource Hints & Font Preloads -->
+  <link rel="preload" href="/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link href="/favicon.svg?v=20261104" rel="icon" type="image/svg+xml"/>
+<link href="/favicon.ico?v=20261104" rel="alternate icon" type="image/x-icon"/>
+<link href="/apple-touch-icon.png?v=20261104" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<meta content="#0a0b0c" name="theme-color"/>
+<!-- Sitemap Reference -->
+<link href="/sitemap.xml" rel="sitemap" title="Sitemap" type="application/xml"/>
+<!-- Open Graph / Facebook -->
+<meta content="website" property="og:type"/>
+<meta content="fa_IR" property="og:locale"/>
+<meta content="اکوسیستم سلامت دیجیتال پزشکآن" property="og:site_name"/>
+<meta content="پزشکآن | جستجوی پزشک و نوبت آنلاین؛ نرم‌افزار مدیریت مطب و کلینیک" property="og:title"/>
+<meta content="پزشک خود را بر اساس نام، تخصص و شهر پیدا کنید و آنلاین نوبت بگیرید. پزشکآن برای مطب و کلینیک: نوبت‌دهی، پرونده الکترونیک، مالی و پیامک." property="og:description"/>
+<meta content="https://pezeshk-on.ir/" property="og:url"/>
+<meta content="https://pezeshk-on.ir/favicon.svg?v=20261104" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="نماد اکوسیستم سلامت دیجیتال پزشکآن" property="og:image:alt"/>
+<!-- Twitter Card -->
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="پزشکآن | جستجوی پزشک و نوبت آنلاین؛ نرم‌افزار مدیریت مطب و کلینیک" name="twitter:title"/>
+<meta content="پزشک خود را بر اساس نام، تخصص و شهر پیدا کنید و آنلاین نوبت بگیرید. پزشکآن برای مطب و کلینیک: نوبت‌دهی، پرونده الکترونیک، مالی و پیامک." name="twitter:description"/>
+<meta content="https://pezeshk-on.ir/favicon.svg?v=20261104" name="twitter:image"/>
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://pezeshk-on.ir/#website",
+        "url": "https://pezeshk-on.ir/",
+        "name": "اکوسیستم سلامت دیجیتال پزشکآن",
+        "description": "پلتفرم جامع پرونده الکترونیک سلامت، نوبت‌دهی و اتوماسیون مطب و کلینیک",
+        "inLanguage": "fa-IR",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://pezeshk-on.ir/doctors?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "MedicalOrganization",
+        "@id": "https://pezeshk-on.ir/#organization",
+        "name": "اکوسیستم سلامت دیجیتال پزشکآن",
+        "url": "https://pezeshk-on.ir/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pezeshk-on.ir/favicon.svg?v=20261104"
+        },
+        "description": "جامع‌ترین اکوسیستم سلامت دیجیتال و سامانه پیشرفته پرونده الکترونیک سلامت (EMR)",
+        "telephone": "+98-21-88884444",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+98-21-88884444",
+          "contactType": "customer support",
+          "availableLanguage": ["fa", "Persian"]
+        },
+        "medicalSpecialty": [
+          "https://schema.org/PrimaryCare",
+          "https://schema.org/Physiotherapy",
+          "https://schema.org/Cardiovascular"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "سامانه پرونده الکترونیک سلامت پزشکآن",
+        "operatingSystem": "Web, Chrome, Firefox, Safari, Edge",
+        "applicationCategory": "HealthApplication",
+        "url": "https://pezeshk-on.ir/product",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "IRR"
+        }
+      }
+    ]
+  }
+  </script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;800&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet"/>
+<script>document.documentElement.setAttribute('data-theme','dark');</script>
+<link href="/shared.css?v=20261103v43" rel="stylesheet"/>
+<link href="/home3d.css?v=25" rel="stylesheet"/>
+</head>
+<body class="h3-home">
+<!-- Header Bar (Pinned when scrolling past Hero) -->
+<header class="site-header site-header-sticky" id="stickySiteHeader">
+<div class="container header-inner">
+<div class="header-brand-cluster">
+<a class="brand-wrap" href="/" title="صفحه اصلی پزشکآن (PEZESHK-ON)">
+<div class="brand-logo-emblem">
+<img alt="لوگوی پزشکآن PEZESHK-ON" height="38" src="/pezeshkon-logo.svg?v=20261104" width="38"/>
+</div>
+<div class="brand-text">
+<div class="brand-title-row">
+<span class="brand-title-fa">پزشکـــآن</span>
+
+</div>
+<span class="brand-subtitle-fa">پلتفرم سلامت دیجیتال</span>
+</div>
+</a>
+</div>
+<!-- Desktop Nav (Axon-Style Role Accordions: مراجعان & پزشکان) -->
+<ul class="main-nav">
+<li><a class="nav-link" href="/appointments">نوبت‌دهی مطب</a></li>
+<li><a class="nav-link" href="/mag">مجله سلامت</a></li>
+<!-- 1. فهرست آکاردئونی مراجعان -->
+<!-- 2. فهرست آکاردئونی پزشکان -->
+<li class="nav-dropdown nav-dropdown-doctors" id="navDropdownDoctors">
+<button aria-expanded="false" class="nav-dropdown-trigger" onclick="toggleDesktopDropdown(event, 'navDropdownDoctors')" type="button">
+<span>برای پزشکان</span>
+<svg class="svg-icon nav-chevron" fill="none" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24"><polyline points="6 9 12 15 18 9"></polyline></svg>
+</button>
+<div class="nav-dropdown-menu" role="menu">
+<a class="nav-dropdown-link" href="/packages">
+<div class="nav-dropdown-icon">
+<svg class="svg-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="5"></rect><line x1="2" x2="22" y1="10" y2="10"></line></svg>
+</div>
+<div class="nav-dropdown-text">
+<strong>تعرفه‌ها و پلن‌های اشتراک</strong>
+<span>بررسی پلن‌های مدیریت مطب و طرح ۳ ماه رایگان</span>
+</div>
+</a>
+<a class="nav-dropdown-link" href="/start">
+<div class="nav-dropdown-icon">
+<svg class="svg-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="8.5" cy="7" r="4"></circle><line x1="20" x2="20" y1="8" y2="14"></line><line x1="23" x2="17" y1="11" y2="11"></line></svg>
+</div>
+<div class="nav-dropdown-text">
+<strong>ثبت‌نام و شروع همکاری پزشکان</strong>
+<span>راه‌اندازی رایگان مطب هوشمند در کمتر از ۴۸ ساعت</span>
+</div>
+</a>
+<a class="nav-dropdown-link" href="/download?role=doctors">
+<div class="nav-dropdown-icon">
+<svg class="svg-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="3"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>
+</div>
+<div class="nav-dropdown-text">
+<strong>دموی آنلاین پنل پزشکان</strong>
+<span>مشاهده آنلاین و کار با محیط CRM و پرونده الکترونیک</span>
+</div>
+</a>
+</div>
+</li>
+<!-- 2.5. فهرست آکاردئونی خدمات تخصصی کلینیکال -->
+<!-- 3. نوبت‌دهی مطب -->
+<!-- 4. تعرفه و پلن‌ها -->
+<li><a class="nav-link" href="/packages">تعرفه و پلن‌ها</a></li>
+<!-- 5. درباره ما و تماس با ما -->
+<li><a class="nav-link" href="/about">درباره ما</a></li>
+<li><a class="nav-link" href="/contact">ارتباط با ما</a></li>
+
+</ul>
+<!-- Header Actions -->
+<div class="header-actions">
+<a class="pez-shell-pill-download pez-shell-pill-demo" href="https://app.pezeshk-on.ir/demo" title="دریافت دموی زنده سامانه ابری پزشکآن">
+<svg class="svg-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" style="width:14px;height:14px;flex-shrink:0;vertical-align:middle;" viewbox="0 0 24 24">
+<rect height="14" rx="2" width="20" x="2" y="3"></rect>
+<line x1="8" x2="16" y1="21" y2="21"></line>
+<line x1="12" x2="12" y1="17" y2="21"></line>
+<polygon fill="currentColor" points="10 7.5 15 10 10 12.5"></polygon>
+</svg>
+<span>دریافت دمو</span>
+</a>
+<div class="header-auth-capsule">
+<a class="auth-capsule-btn auth-combined-btn" href="javascript:void(0)" onclick="openLoginNotice('select')" title="ورود و ثبت‌نام در سامانه سلامت پزشکآن">
+<svg class="svg-icon" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;" viewbox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" x2="3" y1="12" y2="12"></line></svg>
+<span>ورود و ثبت‌نام</span>
+</a>
+</div>
+<button aria-label="منوی موبایل" class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="منو" type="button">
+<svg class="svg-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><line x1="3" x2="21" y1="12" y2="12"></line><line x1="3" x2="21" y1="6" y2="6"></line><line x1="3" x2="21" y1="18" y2="18"></line></svg>
+</button>
+</div>
+</div>
+</header>
+<!-- منوی موبایل صفحهٔ اصلی (بازطراحی ۲۹ آبان): ردیف‌های ساده با آیکون، سه گروه بازشو، ورود و ثبت کلینیک پایین -->
+<div id="mobileNavDrawer" onclick="handleDrawerBackdropClick(event)">
+<nav class="drawer-content h3-dr" aria-label="منوی اصلی">
+  <div class="h3-dr-head">
+    <a class="h3-dr-brand" href="/">
+      <img alt="" height="34" src="/pezeshkon-logo.svg?v=20261104" width="34"/>
+      <span><b>پزشکـــآن</b><small>پلتفرم سلامت دیجیتال</small></span>
+    </a>
+    <button aria-label="بستن منو" class="h3-dr-close" onclick="toggleMobileMenu()" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+
+  <a class="h3-dr-search" href="/doctors">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <span>جستجوی پزشک یا تخصص</span>
+  </a>
+
+  <ul class="h3-dr-list">
+    <li><a class="h3-dr-row" href="/appointments">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <span>نوبت‌دهی مطب</span></a></li>
+    <li><a class="h3-dr-row" href="/mag">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+      <span>مجلهٔ سلامت</span></a></li>
+    <li><a class="h3-dr-row" href="/" aria-current="page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+      <span>صفحهٔ اصلی</span></a></li>
+
+    <li class="drawer-accordion h3-dr-group" id="drawerAccDoctors">
+      <button class="h3-dr-row" onclick="toggleDrawerNavAccordion('drawerAccDoctors')" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg>
+        <span>برای پزشکان و کلینیک‌ها</span>
+        <svg class="h3-dr-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <div class="h3-dr-sub"><div>
+        <a href="/packages">تعرفه‌ها و پلن‌های اشتراک</a>
+        <a href="/download?role=doctors">دموی پنل پزشکان</a>
+        <a href="https://app.pezeshk-on.ir/demo">دموی زندهٔ سامانه</a>
+      </div></div>
+    </li>
+
+    <li><a class="h3-dr-row" href="/about">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span>دربارهٔ ما</span></a></li>
+    <li><a class="h3-dr-row" href="/contact">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>ارتباط با ما</span></a></li>
+  </ul>
+
+  <div class="h3-dr-foot">
+    <div class="h3-dr-auth">
+      <a class="h3-dr-btn" href="javascript:void(0)" onclick="openLoginNotice('patient')">ورود مراجعان</a>
+      <a class="h3-dr-btn" href="javascript:void(0)" onclick="openLoginNotice('doctor')">ورود پزشکان</a>
+    </div>
+    <a class="h3-dr-btn h3-dr-btn--main" href="/start">ثبت کلینیک؛ ۳ ماه رایگان</a>
+  </div>
+</nav>
+</div>
+<div class="h3-backdrop" aria-hidden="true"></div>
+<div class="h3-scene" id="h3Scene" aria-hidden="true"></div>
+<nav class="h3-markers" aria-label="جستجوی پزشک از روی بدن">
+  <a class="h3-marker" href="/doctors?region=head" data-anchor="head" data-dir="1" title="پزشکان سر و مغز"><i></i><span><b>سر و مغز</b></span></a>
+  <a class="h3-marker" href="/doctors?region=eye" data-anchor="eye" data-dir="1" title="پزشکان چشم"><i></i><span><b>چشم</b></span></a>
+  <a class="h3-marker" href="/doctors?region=ent" data-anchor="ent" data-dir="1" title="پزشکان گوش، حلق و بینی"><i></i><span><b>گوش، حلق و بینی</b></span></a>
+  <a class="h3-marker" href="/doctors?region=mouth" data-anchor="mouth" data-dir="1" title="پزشکان دهان و دندان"><i></i><span><b>دهان و دندان</b></span></a>
+  <a class="h3-marker" href="/doctors?region=neck" data-anchor="neck" data-dir="1" title="پزشکان گردن"><i></i><span><b>گردن</b></span></a>
+  <a class="h3-marker" href="/doctors?region=shoulder" data-anchor="shoulder" data-dir="1" title="پزشکان شانه"><i></i><span><b>شانه</b></span></a>
+  <a class="h3-marker" href="/doctors?region=heart" data-anchor="heart" data-dir="1" title="پزشکان قلب"><i></i><span><b>قلب</b></span></a>
+  <a class="h3-marker" href="/doctors?region=lungs" data-anchor="lungs" data-dir="1" title="پزشکان ریه"><i></i><span><b>ریه</b></span></a>
+  <a class="h3-marker" href="/doctors?region=chest" data-anchor="chest" data-dir="1" title="پزشکان قفسهٔ سینه"><i></i><span><b>قفسهٔ سینه</b></span></a>
+  <a class="h3-marker" href="/doctors?region=spine" data-anchor="spine" data-dir="1" title="پزشکان ستون فقرات و کمر"><i></i><span><b>ستون فقرات و کمر</b></span></a>
+  <a class="h3-marker" href="/doctors?region=abdomen" data-anchor="abdomen" data-dir="1" title="پزشکان شکم و گوارش"><i></i><span><b>شکم و گوارش</b></span></a>
+  <a class="h3-marker" href="/doctors?region=kidney" data-anchor="kidney" data-dir="1" title="پزشکان کلیه و مجاری ادراری"><i></i><span><b>کلیه و مجاری ادراری</b></span></a>
+  <a class="h3-marker" href="/doctors?region=pelvis" data-anchor="pelvis" data-dir="1" title="پزشکان لگن"><i></i><span><b>لگن</b></span></a>
+  <a class="h3-marker" href="/doctors?region=hand" data-anchor="hand" data-dir="1" title="پزشکان دست و مچ"><i></i><span><b>دست و مچ</b></span></a>
+  <a class="h3-marker" href="/doctors?region=knee" data-anchor="knee" data-dir="1" title="پزشکان زانو"><i></i><span><b>زانو</b></span></a>
+  <a class="h3-marker" href="/doctors?region=bones_joints" data-anchor="bones_joints" data-dir="1" title="پزشکان استخوان و مفاصل"><i></i><span><b>استخوان و مفاصل</b></span></a>
+  <a class="h3-marker" href="/doctors?region=foot" data-anchor="foot" data-dir="1" title="پزشکان پا و مچ پا"><i></i><span><b>پا و مچ پا</b></span></a>
+</nav>
+<nav class="h3-rail" id="h3Rail" aria-label="بخش‌های صفحه"></nav>
+<main>
+<!-- 01. هیرو: شروع سفر از بالای بدن -->
+<section class="h3-sec" data-stop="hero" data-side="start" id="heroStage" aria-label="معرفی پزشکآن">
+  <div class="h3-wrap">
+    <div class="h3-copy">
+      <h1 class="h3-title h3-reveal">پزشک خود را پیدا کنید؛<br/><b>نوبت آنلاین بگیرید</b></h1>
+      <form class="h3-search h3-reveal" action="/doctors" method="get" role="search" id="h3Search" autocomplete="off">
+        <label class="h3-sr" for="h3SearchInput">جستجوی پزشک یا تخصص</label>
+        <span class="h3-search-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+        <input id="h3SearchInput" name="q" type="search" maxlength="80" placeholder="پزشک، تخصص یا بیماری…"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="h3SearchList" enterkeyhint="search">
+        <button type="submit" class="h3-search-go">جستجو</button>
+        <ul class="h3-suggest" id="h3SearchList" role="listbox" hidden></ul>
+      </form>
+      <nav class="h3-chips h3-reveal" aria-label="تخصص‌های پرجستجو">
+        <a href="/doctors?specialty=orthopedics">ارتوپدی</a>
+        <a href="/doctors?specialty=physical_medicine">طب فیزیکی</a>
+        <a href="/doctors?specialty=cardiology">قلب و عروق</a>
+        <a href="/doctors?specialty=dermatology">پوست و مو</a>
+        <a href="/doctors?specialty=colorectal">کولورکتال</a>
+      </nav>
+      <div class="h3-clinic h3-reveal">
+        <span>پزشک یا مدیر کلینیک هستید؟</span>
+        <a class="h3-btn h3-btn--main" href="/start">ثبت کلینیک</a>
+        <a class="h3-btn" href="https://app.pezeshk-on.ir/demo">دموی زنده</a>
+      </div>
+    </div>
+  </div>
+  
+</section>
+<!-- 02 تا 07. کارت‌های ناحیهٔ بدن؛ هر کدام یک ایستگاه روی بدن. پزشکان و مقاله‌ها را home3d.js از /api/home-regions پر می‌کند -->
+<section class="h3-sec" data-stop="book" data-side="end" data-region="neck" id="features" aria-labelledby="h3-r-neck">
+  <div class="h3-wrap">
+    <article class="h3-card h3-rcard h3-reveal">
+      <header class="h3-rhead">
+        <span class="h3-rico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>
+        <div>
+          <span class="h3-step">ناحیهٔ ۱ از ۶</span>
+          <h2 class="h3-h2" id="h3-r-neck">سر، گردن و شانه</h2>
+        </div>
+      </header>
+      <div class="h3-rblock" data-part="doctors" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg><span>پزشکان این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <div class="h3-rblock" data-part="articles" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>مقالات برتر این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <a class="h3-more h3-rmore" href="/doctors?region=head,eye,ent,mouth,neck,shoulder">همهٔ پزشکان این ناحیه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
+    </article>
+  </div>
+</section>
+<section class="h3-sec" data-stop="emr" data-side="start" data-region="heart" aria-labelledby="h3-r-heart">
+  <div class="h3-wrap">
+    <article class="h3-card h3-rcard h3-reveal">
+      <header class="h3-rhead">
+        <span class="h3-rico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg></span>
+        <div>
+          <span class="h3-step">ناحیهٔ ۲ از ۶</span>
+          <h2 class="h3-h2" id="h3-r-heart">قلب، ریه و قفسهٔ سینه</h2>
+        </div>
+      </header>
+      <div class="h3-rblock" data-part="doctors" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg><span>پزشکان این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <div class="h3-rblock" data-part="articles" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>مقالات برتر این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <a class="h3-more h3-rmore" href="/doctors?region=heart,lungs,chest">همهٔ پزشکان این ناحیه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
+    </article>
+  </div>
+</section>
+<section class="h3-sec" data-stop="physio" data-side="end" data-region="spine" aria-labelledby="h3-r-spine">
+  <div class="h3-wrap">
+    <article class="h3-card h3-rcard h3-reveal">
+      <header class="h3-rhead">
+        <span class="h3-rico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2.5" width="8" height="4.5" rx="1.6"/><rect x="8" y="9.75" width="8" height="4.5" rx="1.6"/><rect x="8" y="17" width="8" height="4.5" rx="1.6"/><path d="M5 4.75h3M16 4.75h3M5 12h3M16 12h3M5 19.25h3M16 19.25h3"/></svg></span>
+        <div>
+          <span class="h3-step">ناحیهٔ ۳ از ۶</span>
+          <h2 class="h3-h2" id="h3-r-spine">کمر، ستون فقرات و شکم</h2>
+        </div>
+      </header>
+      <div class="h3-rblock" data-part="doctors" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg><span>پزشکان این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <div class="h3-rblock" data-part="articles" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>مقالات برتر این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <a class="h3-more h3-rmore" href="/doctors?region=spine,abdomen,kidney">همهٔ پزشکان این ناحیه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
+    </article>
+  </div>
+</section>
+<section class="h3-sec" data-stop="sms" data-side="start" data-region="pelvis" aria-labelledby="h3-r-pelvis">
+  <div class="h3-wrap">
+    <article class="h3-card h3-rcard h3-reveal">
+      <header class="h3-rhead">
+        <span class="h3-rico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="4" r="1"/><path d="m18 19 1-7-6 1"/><path d="m5 8 3-3 5.5 3-2.36 3.5"/><path d="M4.24 14.5a5 5 0 0 0 6.88 6"/><path d="M13.76 17.5a5 5 0 0 0-6.88-6"/></svg></span>
+        <div>
+          <span class="h3-step">ناحیهٔ ۴ از ۶</span>
+          <h2 class="h3-h2" id="h3-r-pelvis">لگن، مفصل ران و دست</h2>
+        </div>
+      </header>
+      <div class="h3-rblock" data-part="doctors" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg><span>پزشکان این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <div class="h3-rblock" data-part="articles" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>مقالات برتر این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <a class="h3-more h3-rmore" href="/doctors?region=pelvis,hand">همهٔ پزشکان این ناحیه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
+    </article>
+  </div>
+</section>
+<section class="h3-sec" data-stop="pay" data-side="end" data-region="knee" aria-labelledby="h3-r-knee">
+  <div class="h3-wrap">
+    <article class="h3-card h3-rcard h3-reveal">
+      <header class="h3-rhead">
+        <span class="h3-rico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg></span>
+        <div>
+          <span class="h3-step">ناحیهٔ ۵ از ۶</span>
+          <h2 class="h3-h2" id="h3-r-knee">زانو، استخوان و مفاصل</h2>
+        </div>
+      </header>
+      <div class="h3-rblock" data-part="doctors" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg><span>پزشکان این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <div class="h3-rblock" data-part="articles" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>مقالات برتر این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <a class="h3-more h3-rmore" href="/doctors?region=knee,bones_joints">همهٔ پزشکان این ناحیه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
+    </article>
+  </div>
+</section>
+<section class="h3-sec" data-stop="foot" data-side="start" data-region="foot" aria-labelledby="h3-r-foot">
+  <div class="h3-wrap">
+    <article class="h3-card h3-rcard h3-reveal">
+      <header class="h3-rhead">
+        <span class="h3-rico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4M4 13h4"/></svg></span>
+        <div>
+          <span class="h3-step">ناحیهٔ ۶ از ۶</span>
+          <h2 class="h3-h2" id="h3-r-foot">پا، مچ و کف پا</h2>
+        </div>
+      </header>
+      <div class="h3-rblock" data-part="doctors" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg><span>پزشکان این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <div class="h3-rblock" data-part="articles" hidden>
+        <h3 class="h3-rlabel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg><span>مقالات برتر این ناحیه</span></h3>
+        <div class="h3-rlist"></div>
+      </div>
+      <a class="h3-more h3-rmore" href="/doctors?region=foot">همهٔ پزشکان این ناحیه <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
+    </article>
+  </div>
+</section>
+<!-- 08. مجله سلامت (فقط وقتی مقالهٔ منتشرشده هست) -->
+<section class="h3-sec h3-sec--mid" data-stop="mag" id="homeMag" aria-labelledby="h3-mag-title" hidden>
+  <div class="h3-wrap">
+    <div class="h3-wide h3-reveal">
+      <div class="h3-mag-head">
+        <h2 class="h3-h2" id="h3-mag-title">مجله سلامت</h2>
+        <a class="h3-more" href="/mag">همهٔ مقالات <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
+      </div>
+      <div class="h3-mag-grid" id="h3MagGrid"></div>
+    </div>
+  </div>
+</section>
+</main>
+  <!-- Footer -->
+  <footer class="h3-footer">
+    <div class="h3-fwrap">
+      <div class="h3-ftop">
+        <div class="h3-fbrand">
+          <a class="h3-flogo" href="/" aria-label="پزشکآن">
+            <img src="/pezeshkon-logo.svg?v=20261104" alt="" width="44" height="44" data-img-slot="footer_logo">
+            <span><b>پزشکآن</b><small>پلتفرم سلامت دیجیتال</small></span>
+          </a>
+          <p>پزشک مناسب را پیدا کنید و آنلاین نوبت بگیرید. برای پزشکان و مراکز درمانی: نوبت‌دهی، پروندهٔ الکترونیک و مدیریت مطب در یک سامانه.</p>
+          <div class="h3-fcta">
+            <a class="h3-btn h3-btn--main" href="/doctors"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>جستجوی پزشک</a>
+            <a class="h3-btn" href="/start"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></svg>ثبت کلینیک</a>
+          </div>
+        </div>
+        <nav class="h3-fcol" aria-label="برای بیماران">
+          <h3>برای بیماران</h3>
+          <ul>
+            <li><a href="/doctors">پزشکان پزشکآن</a></li>
+            <li><a href="/appointments">نوبت‌دهی آنلاین</a></li>
+            <li><a href="/mag">مجله سلامت</a></li>
+            <li><a href="/mag#pillars">دپارتمان‌های تخصصی مجله</a></li>
+          </ul>
+        </nav>
+        <nav class="h3-fcol" aria-label="برای پزشکان و مراکز">
+          <h3>برای پزشکان و مراکز</h3>
+          <ul>
+            <li><a href="/packages">پکیج‌ها و تعرفه‌ها</a></li>
+          </ul>
+        </nav>
+        <nav class="h3-fcol" aria-label="پزشکآن">
+          <h3>پزشکآن</h3>
+          <ul>
+            <li><a href="/about">درباره ما</a></li>
+            <li><a href="/contact">تماس با ما</a></li>
+            <li><a href="/tutorials">راهنما و آموزش سامانه</a></li>
+            <li><a href="/features">قابلیت‌ها</a></li>
+            <li><a href="/start">درخواست دمو</a></li>
+          </ul>
+        </nav>
+        <div class="h3-fcol h3-fcontact">
+          <h3>ارتباط با ما</h3>
+          <a class="h3-fline" href="tel:09102626113"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><small>پشتیبانی</small><b dir="ltr">۰۹۱۰۲۶۲۶۱۱۳</b></span></a>
+          <p class="h3-fline"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg><span><small>دفتر مرکزی</small><b>کرج، عظیمیه، میدان کوهنورد</b></span></p>
+        </div>
+      </div>
+      <div class="h3-fbottom">
+        <span>© تمامی حقوق مادی و معنوی متعلق به شرکت دانش‌بنیان سلامت دیجیتال پزشکآن است.</span>
+        <span class="h3-flinks"><a href="/about">قوانین و حریم خصوصی</a><a href="/contact">سلب مسئولیت پزشکی</a></span>
+        <span class="h3-fmeta">طراحی: <a href="https://onsupp.com/" rel="noopener" target="_blank">onsupp.com</a> · <span class="h3-credit">مدل آناتومی: <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html" rel="noopener" target="_blank">BodyParts3D</a>، <span dir="ltr">© DBCLS · CC BY 4.0</span></span></span>
+      </div>
+    </div>
+  </footer>
+<script src="/gsap.min.js" defer></script>
+<script src="/lenis.min.js" defer></script>
+<script src="/shared.js?v=20261103v43" defer></script>
+<script src="/three.min.js" defer></script>
+<script src="/home3d.js?v=17" defer></script>
+<script src="/home-search.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "اکوسیستم سلامت دیجیتال پزشکآن",
+  "short_name": "پزشکآن",
+  "description": "پلتفرم جامع پرونده الکترونیک سلامت، مدیریت مطب و نوبت‌دهی آنلاین",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0070E0",
+  "icons": [
+    {
+      "src": "/favicon.svg?v=20261104",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/apple-touch-icon.png?v=20261104",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

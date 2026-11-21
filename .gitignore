@@ -1,0 +1,53 @@
+# Pezeshkan Medical Ecosystem - Hardened .gitignore
+# Prevents accidental credential leaks, customer data leaks, and server artifacts
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Patient / Clinician Sensitive Data (PHI / PII)
+mag/content/leads.json
+mag/content/inquiries.json
+data/secure/
+*.tmp.*
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# OS Artifacts & Logs
+.DS_Store
+Thumbs.db
+*.log
+logs/
+tmp_chrome/
+scratch/
+tools/universal_cms/cms_data/
+tools/universal_cms/uploads/
+
+# Local Database Binaries
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+data/*.sqlite3
+data/*.sqlite3-wal
+data/*.sqlite3-shm
+tests/*.json
+
+# Local-only: DB dumps and old manual backups
+pezeshkan_full_database_backup/
+*.bak
+*.bak-*
+index.html.bak-*
+.agents/
+data/leads.json
+data/migration/
+*.empty-bak

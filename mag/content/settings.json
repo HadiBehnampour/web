@@ -1,0 +1,27 @@
+{
+  "siteTitle": "مجله سلامت پزشکآن",
+  "siteSubtitle": "پلتفرم دانش سلامت، ارزیابی بالینی و نوبت‌دهی آنلاین",
+  "editorialLeader": "دکتر مهران رادمنش (متخصص جراحی مغز و اعصاب)",
+  "announcementBanner": {
+    "enabled": true,
+    "text": "ویژه‌نامه راهنمای درمان غیرجراحی ستون فقرات و روش‌های نوین طب فیزیکی منتشر شد.",
+    "ctaText": "مطالعه ویژه‌نامه",
+    "ctaLink": "#article-lumbar"
+  },
+  "contactPhone": "۰۹۱۰۲۶۲۶۱۱۳",
+  "address": "کرج عظیمیه میدان کوهنورد",
+  "emergencyTriageEnabled": true,
+  "seo": {
+    "titleTemplate": "%title% | مجله سلامت پزشکآن",
+    "defaultMetaDescription": "پایگاه جامع دانش سلامت، راهنماهای بالینی پزشکی، ارزیابی آنلاین علائم و رزرو نوبت با تایید هیئت علمی و پزشکان متخصص.",
+    "defaultKeywords": "مجله سلامت, دیسک کمر, ارزیابی علائم, سونوگرافی بارداری, تریاژ اورژانس, پزشکآن, مشاوره پزشکی",
+    "googleVerification": "google-site-verification=pezeshkan_mag_secure_token_2026",
+    "bingVerification": "BING_TOKEN_888",
+    "googleAnalyticsId": "G-PEZESHKAN2026",
+    "schemaType": "MedicalOrganization",
+    "canonicalBase": "https://pezeshk-on.ir",
+    "robotsDefault": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "googleSiteVerification": "AUDIT_VERIFY_TOKEN_999"
+  },
+  "lastUpdated": "2026-10-18T06:29:39Z"
+}

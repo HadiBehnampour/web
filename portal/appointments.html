@@ -1,0 +1,1134 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>نوبت‌دهی مطب و لیست پزشکان متخصص | سامانه نوبت‌دهی آنلاین پزشکآن</title>
+  <meta name="description" content="نوبت‌دهی آنلاین مطب و لیست پزشکان متخصص و فوق‌تخصص پزشکآن. مشاهده آدرس مطب، ساعات کاری، شماره نظام پزشکی و رزرو اینترنتی نوبت حضوری یا مشاوره آنلاین.">
+  <meta name="keywords" content="نوبت دهی مطب, لیست پزشکان, رزرو نوبت پزشک, نوبت دهی اینترنتی پزشکآن, آدرس مطب پزشکان, نوبت حضوری مطب">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://pezeshk-on.ir/appointments">
+
+  <!-- Favicon & PWA Manifest -->
+    <!-- Performance: Critical Font Preloads -->
+  <link rel="preload" href="/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261104">
+  <link rel="alternate icon" type="image/x-icon" href="/favicon.ico?v=20261104">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261104">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0070E0">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="پزشکآن (Pezeshkan)">
+  <meta property="og:title" content="نوبت‌دهی مطب و لیست پزشکان متخصص | سامانه نوبت‌دهی آنلاین پزشکآن">
+  <meta property="og:description" content="مشاهده لیست پزشکان متخصص، ساعت کاری، آدرس مطب و دریافت آنی نوبت اینترنتی در سامانه سلامت دیجیتال پزشکآن.">
+  <meta property="og:url" content="https://pezeshk-on.ir/appointments">
+
+  <!-- Structured Data (MedicalClinic / Physician Directory) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "سامانه نوبت‌دهی مطب و لیست پزشکان پزشکآن",
+    "url": "https://pezeshk-on.ir/appointments",
+    "description": "نوبت‌دهی آنلاین مطب و فهرست پزشکان متخصص طرف قرارداد سامانه سلامت دیجیتال پزشکآن"
+  }
+  </script>
+  <script>document.documentElement.setAttribute("data-theme","light");try{localStorage.setItem("pezeshkan_theme","light");}catch(e){}</script>
+  <link rel="stylesheet" href="/shared.css?v=20261029v20">
+</head>
+<body>
+
+  <!-- Main Navigation Header (Axon-Style Role Accordions: مراجعان & پزشکان) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand-cluster">
+        <a href="/" class="brand-wrap" title="صفحه اصلی پزشکآن (PEZESHK-ON)">
+          <div class="brand-logo-emblem">
+            <img src="/pezeshkon-logo.svg?v=20261104" alt="لوگوی پزشکآن PEZESHK-ON" width="38" height="38">
+          </div>
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <span class="brand-title-fa">پزشکـــآن</span>
+              <span class="brand-wordmark-en">PEZESHK-ON</span>
+            </div>
+            <span class="brand-subtitle-fa">پلتفرم سلامت دیجیتال</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Nav (Axon-Style Role Accordions: مراجعان & پزشکان) -->
+      <ul class="main-nav">
+        <li><a href="/appointments" class="nav-link active">نوبت‌دهی مطب</a></li>
+<li><a class="nav-link" href="/mag">مجله سلامت</a></li>
+        <!-- 1. فهرست آکاردئونی مراجعان -->
+
+        <!-- 2. فهرست آکاردئونی پزشکان -->
+        <li class="nav-dropdown nav-dropdown-doctors" id="navDropdownDoctors">
+          <button type="button" class="nav-dropdown-trigger " onclick="toggleDesktopDropdown(event, 'navDropdownDoctors')" aria-expanded="false">
+            
+            <span>برای پزشکان</span>
+            <svg class="svg-icon nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="/packages" class="nav-dropdown-link">
+              <div class="nav-dropdown-icon">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+              </div>
+              <div class="nav-dropdown-text">
+                <strong>تعرفه‌ها و پلن‌های اشتراک</strong>
+                <span>بررسی پلن‌های مدیریت مطب و طرح ۳ ماه رایگان</span>
+              </div>
+            </a>
+            <a href="/start" class="nav-dropdown-link">
+              <div class="nav-dropdown-icon">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+              </div>
+              <div class="nav-dropdown-text">
+                <strong>ثبت‌نام و شروع همکاری پزشکان</strong>
+                <span>راه‌اندازی رایگان مطب هوشمند در کمتر از ۴۸ ساعت</span>
+              </div>
+            </a>
+            <a href="/download?role=doctors" class="nav-dropdown-link">
+              <div class="nav-dropdown-icon">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div class="nav-dropdown-text">
+                <strong>دموی آنلاین پنل پزشکان</strong>
+                <span>مشاهده آنلاین و کار با محیط CRM و پرونده الکترونیک</span>
+              </div>
+            </a>
+          </div>
+        </li>
+        <!-- 2.5. فهرست آکاردئونی خدمات تخصصی کلینیکال -->
+
+        <!-- 3. نوبت‌دهی مطب -->
+
+        <!-- 4. صفحه کلی آموزش -->
+        <li><a class="nav-link" href="/packages">تعرفه و پلن‌ها</a></li>
+
+        <!-- 5. درباره ما و تماس با ما -->
+        <li><a href="/about" class="nav-link ">درباره ما</a></li>
+        <li><a href="/contact" class="nav-link ">ارتباط با ما</a></li>
+
+      </ul>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <a class="pez-shell-pill-download pez-shell-pill-demo" href="https://app.pezeshk-on.ir/demo" title="دریافت دموی زنده سامانه ابری پزشکآن">
+          <svg class="svg-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" style="width:14px;height:14px;flex-shrink:0;vertical-align:middle;" viewBox="0 0 24 24">
+            <rect height="14" rx="2" width="20" x="2" y="3"></rect>
+            <line x1="8" x2="16" y1="21" y2="21"></line>
+            <line x1="12" x2="12" y1="17" y2="21"></line>
+            <polygon fill="currentColor" points="10 7.5 15 10 10 12.5"></polygon>
+          </svg>
+          <span>دریافت دمو</span>
+        </a>
+        
+
+        <div class="header-auth-capsule">
+          <a href="javascript:void(0)" onclick="openLoginNotice('select')" class="auth-capsule-btn auth-combined-btn" title="ورود و ثبت‌نام در سامانه سلامت پزشکآن">
+            <svg class="svg-icon" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+            <span>ورود و ثبت‌نام</span>
+          </a>
+        </div>
+
+        <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="منو" aria-label="منوی موبایل">
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer (Axon-Style Role Accordions) -->
+  <div id="mobileNavDrawer" onclick="handleDrawerBackdropClick(event)">
+    <div class="drawer-content">
+      <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--glass-border); padding-bottom:14px;">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <div class="brand-logo-emblem" style="width:34px; height:34px; border-radius:9px;">
+            <img src="/pezeshkon-logo.svg?v=20261104" alt="لوگوی پزشکآن PEZESHK-ON" width="28" height="28">
+          </div>
+          <div style="display:flex; flex-direction:column;">
+            <span style="font-weight:900; color:var(--text-pure); font-size:15px; line-height:1.2;">پزشکـــآن</span>
+            <span style="font-family:var(--font-mono); font-size:9.5px; font-weight:700; color:var(--brand-primary); letter-spacing:0.8px;" dir="ltr">PEZESHK-ON</span>
+          </div>
+        </div>
+        <button type="button" onclick="toggleMobileMenu()" style="background:none; border:none; color:var(--text-muted); cursor:pointer; display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px;" title="بستن منو" aria-label="بستن منو">
+          <svg class="svg-icon" style="width:20px; height:20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <ul class="drawer-nav-list">
+        <li><a href="/appointments" class="nav-link active" style="font-weight:800;">نوبت‌دهی مطب (لیست پزشکان)</a></li>
+        <li><a href="/mag" class="nav-link nav-mag">مجله سلامت</a></li>
+        <li><a href="/" class="nav-link ">صفحه اصلی</a></li>
+
+
+        <!-- آکاردئون ۲: برای پزشکان -->
+        <li class="drawer-accordion drawer-accordion-doctors" id="drawerAccDoctors">
+          <button type="button" class="drawer-accordion-btn" onclick="toggleDrawerNavAccordion('drawerAccDoctors')">
+            <span class="drawer-accordion-title-wrap">
+              <span class="drawer-accordion-badge">
+                <svg class="svg-icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
+              </span>
+              <span>برای پزشکان</span>
+            </span>
+            <svg class="svg-icon drawer-accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="drawer-accordion-body">
+            <a href="/packages" class="drawer-sub-link ">
+              
+              <span>تعرفه‌ها و پلن‌های اشتراک</span>
+            </a>
+            <a href="/start" class="drawer-sub-link ">
+              
+              <span>ثبت‌نام و شروع همکاری پزشکان</span>
+            </a>
+            <a href="/download?role=doctors" class="drawer-sub-link">
+              
+              <span>دموی آنلاین پنل پزشکان</span>
+            </a>
+          </div>
+        </li>
+        <!-- آکاردئون ۳: خدمات تخصصی کلینیکال -->
+
+        <!-- لینک صفحه کلی آموزش و سایر صفحات مستقل -->
+        <li><a class="nav-link" href="/packages" style="font-weight:800;">تعرفه و پلن‌ها</a></li>
+        <li><a href="https://app.pezeshk-on.ir/demo" class="nav-link " style="color:var(--brand-primary); font-weight:800;">دریافت دموی سامانه ابری</a></li>
+        <li><a href="/about" class="nav-link ">درباره ما</a></li>
+        <li><a href="/contact" class="nav-link ">ارتباط با ما</a></li>
+      </ul>
+
+      <div style="margin-top:auto; display:flex; flex-direction:column; gap:10px; padding-top:16px; border-top:1px solid var(--glass-border);">
+        <div class="drawer-auth-cards">
+          <a href="javascript:void(0)" onclick="openLoginNotice('patient')" class="drawer-auth-card drawer-auth-patient">
+            <div class="drawer-auth-icon">
+              <svg class="svg-icon" style="width:18px;height:18px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="drawer-auth-info">
+              <strong>ورود مراجعان</strong>
+              <span>نوبت‌دهی آنلاین و پرونده پزشکی</span>
+            </div>
+          </a>
+          <a href="javascript:void(0)" onclick="openLoginNotice('doctor')" class="drawer-auth-card drawer-auth-doctor">
+            <div class="drawer-auth-icon">
+              <svg class="svg-icon" style="width:18px;height:18px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
+            </div>
+            <div class="drawer-auth-info">
+              <strong>ورود پزشکان</strong>
+              <span>مدیریت مطب و پرونده الکترونیک</span>
+            </div>
+          </a>
+        </div>
+        <a href="/start" class="btn btn-secondary" style="width:100%; justify-content:center; font-size:13px;">شروع همکاری و ۳ ماه رایگان ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- 01. Clinic Appointment Booking Hero & Search Filter -->
+    <section class="appointments-hero-section">
+      <div class="container">
+        <div class="section-title-wrap" style="margin-bottom:28px;">
+          <h1 class="section-h2">نوبت‌دهی مطب و لیست پزشکان متخصص</h1>
+          <p class="section-sub">
+            پزشک متخصص مورد نظر خود را جستجو کنید، ساعات حضور در مطب و اسلات‌های خالی را ببینید و بدون معطلی نوبت حضوری یا مشاوره آنلاین دریافت نمایید.
+          </p>
+        </div>
+
+        <!-- Search & Specialty Filter Box -->
+        <div class="appointments-search-bar">
+          <div class="appointments-search-row">
+            <div class="appointments-search-input-wrap">
+              <input type="text" id="aptSearchInput" class="appointments-search-input" placeholder="جستجوی نام پزشک، تخصص، کلینیک، آدرس مطب یا شماره نظام پزشکی..." oninput="onAptSearchChange()">
+              <svg class="svg-icon appointments-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </div>
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span id="aptTotalCountBadge" style="font-size:12.5px; font-weight:800; padding:8px 14px; border-radius:12px; background:rgba(5,150,105,0.1); color:var(--brand-emerald-vital); border:1px solid rgba(5,150,105,0.25);">
+                در حال بارگذاری لیست پزشکان...
+              </span>
+            </div>
+          </div>
+
+          <div class="appointments-specialty-pills" id="aptFilterPills" role="tablist" aria-label="فیلتر تخصص پزشکان">
+            <button type="button" class="apt-filter-pill active" data-filter="all" onclick="setAptFilter('all')">همه پزشکان متخصص</button>
+            <button type="button" class="apt-filter-pill" data-filter="مغز و اعصاب" onclick="setAptFilter('مغز و اعصاب')">مغز، اعصاب و ستون فقرات</button>
+            <button type="button" class="apt-filter-pill" data-filter="قلب" onclick="setAptFilter('قلب')">قلب، عروق و دیابت</button>
+            <button type="button" class="apt-filter-pill" data-filter="زنان" onclick="setAptFilter('زنان')">زنان، زایمان و مادر</button>
+            <button type="button" class="apt-filter-pill" data-filter="کودکان" onclick="setAptFilter('کودکان')">کودکان و نوزادان</button>
+            <button type="button" class="apt-filter-pill" data-filter="توانبخشی" onclick="setAptFilter('توانبخشی')">طب فیزیکی و توانبخشی</button>
+            <button type="button" class="apt-filter-pill" data-filter="گوارش" onclick="setAptFilter('گوارش')">داخلی، گوارش و کبد</button>
+            <button type="button" class="apt-filter-pill" data-filter="پوست" onclick="setAptFilter('پوست')">پوست، مو و زیبایی</button>
+            <button type="button" class="apt-filter-pill" data-filter="جراحی" onclick="setAptFilter('جراحی')">جراحی و لاغری</button>
+            <button type="button" class="apt-filter-pill" data-filter="داروسازی" onclick="setAptFilter('داروسازی')">مشاوره دارویی</button>
+            <button type="button" class="apt-filter-pill" data-filter="روانپزشک" onclick="setAptFilter('روانپزشک')">اعصاب و روان</button>
+            <button type="button" class="apt-filter-pill" data-filter="ویزیت حضوری" onclick="setAptFilter('ویزیت حضوری')">ویزیت حضوری مطب</button>
+            <button type="button" class="apt-filter-pill" data-filter="مشاوره" onclick="setAptFilter('مشاوره')">مشاوره آنلاین</button>
+          </div>
+        </div>
+
+        <!-- Clinical System Status & Support Bar (Relocated from above header) -->
+        <div class="apt-system-status-bar" role="region" aria-label="وضعیت سامانه و پشتیبانی نوبت‌دهی">
+          <div class="apt-status-items">
+            <div class="apt-status-badge apt-status-badge--emerald">
+              
+              <span class="apt-status-label">سامانه نوبت‌دهی مطب:</span>
+              <strong class="apt-status-val">متصل و بروز</strong>
+            </div>
+            <span class="apt-status-sep" aria-hidden="true"></span>
+            <div class="apt-status-badge apt-status-badge--cyan">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span class="apt-status-label">پایداری سرویس نوبت‌دهی:</span>
+              <strong class="apt-status-val">پایدار (۹۹.۹۹٪)</strong>
+            </div>
+          </div>
+
+          <div class="apt-support-actions">
+            <a href="tel:09102626113" class="apt-support-phone" title="تماس با پشتیبانی نوبت‌دهی">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>پشتیبانی نوبت‌دهی:</span>
+              <strong dir="ltr">۰۹۱۰۲۶۲۶۱۱۳</strong>
+            </a>
+            <a href="/admin" class="apt-admin-btn" title="ورود به پنل مدیریت لیست پزشکان">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+              <span>پنل مدیریت پزشکان</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Active Specialty / Department Filter Notice Banner -->
+        <div id="aptActiveFilterNotice" class="apt-active-filter-banner" style="display:none;" role="status" aria-live="polite"></div>
+
+        <!-- Doctors Directory Grid -->
+        <div id="appointmentsDoctorsGrid" class="doctors-directory-grid">
+          <!-- Rendered dynamically via /api/doctors -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 02. Doctor Join CTA Banner -->
+    <section class="doctor-cta-section" style="padding:10px 0 64px;">
+      <div class="container">
+        <div class="doctor-cta-card">
+          <div class="doctor-cta-content">
+            <div class="doctor-cta-badge">
+              
+              <span>ویژه پزشکان و مراکز درمانی</span>
+            </div>
+            <h3 class="doctor-cta-title">پزشک گرامی، مطب خود را به سامانه نوبت‌دهی هوشمند پزشکآن متصل کنید</h3>
+            <p class="doctor-cta-desc">
+              با عضویت در اکوسیستم پزشکآن، پروفایل رسمی و برنامه نوبت‌دهی مطب شما در این صفحه و مجله سلامت نمایش داده می‌شود و پیامک یادآور خودکار برای مراجعین ارسال می‌گردد.
+            </p>
+          </div>
+          <div class="doctor-cta-actions">
+            <a href="/start" class="btn btn-primary btn-lg" style="padding:14px 28px; font-size:15px;">
+              <span>ثبت مطب و دریافت ۳ ماه اشتراک رایگان</span>
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><polyline points="9 18 15 12 9 6"/></svg>
+            </a>
+            <a href="https://app.pezeshk-on.ir/demo" class="btn btn-secondary" style="padding:14px 20px; font-size:14px;">
+              <span>دریافت دموی آنلاین</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= MODAL: CLINIC APPOINTMENT BOOKING ================= -->
+  <div class="apt-modal-backdrop" id="clinicBookingModalBackdrop" onclick="if(event.target===this) closeClinicBookingModal()">
+    <div class="apt-modal-box" role="dialog" aria-modal="true" aria-labelledby="aptModalTitle">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--glass-border); margin-bottom:16px;">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <div id="aptModalDocAvatar" style="width:44px; height:44px; border-radius:12px; background:rgba(0,115,255,0.12); display:flex; align-items:center; justify-content:center; color:var(--brand-primary);">
+            <svg class="svg-icon" style="width:24px;height:24px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
+          </div>
+          <div>
+            <h3 id="aptModalTitle" style="margin:0; font-size:16px; font-weight:900; color:var(--text-pure);">رزرو نوبت مطب</h3>
+            <p id="aptModalDocSub" style="margin:2px 0 0; font-size:12px; color:var(--text-secondary);">متخصص</p>
+          </div>
+        </div>
+        <button type="button" onclick="closeClinicBookingModal()" style="background:var(--bg-surface-secondary); border:1px solid var(--glass-border); color:var(--text-secondary); width:34px; height:34px; border-radius:10px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center;" title="بستن" aria-label="بستن">
+          <svg class="svg-icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <!-- Step 1: Booking Form -->
+      <form id="clinicBookingForm" onsubmit="submitClinicBooking(event)">
+        <input type="hidden" id="aptFormDocId">
+
+        <div id="aptModalClinicInfo" style="padding:12px 14px; border-radius:12px; background:var(--bg-surface-secondary); border:1px solid var(--glass-border); font-size:12.2px; color:var(--text-secondary); margin-bottom:16px; line-height:1.7;">
+        </div>
+
+        <div style="margin-bottom:14px;">
+          <label style="display:block; font-size:12.5px; font-weight:800; color:var(--text-pure); margin-bottom:7px;">۱. انتخاب ساعت مراجعه به مطب:</label>
+          <div id="aptModalSlotsList" class="dbc-slots-grid"></div>
+          <input type="hidden" id="aptSelectedSlot" required>
+        </div>
+
+        <div style="margin-bottom:14px;">
+          <label for="aptVisitType" style="display:block; font-size:12.5px; font-weight:800; color:var(--text-pure); margin-bottom:6px;">۲. نوع نوبت و خدمت:</label>
+          <select id="aptVisitType" class="appointments-search-input" style="padding:10px 14px; font-size:13px;"></select>
+        </div>
+
+        <div class="apt-modal-form-grid">
+          <div>
+            <label for="aptPatientName" style="display:block; font-size:12.2px; font-weight:800; color:var(--text-pure); margin-bottom:5px;">نام و نام خانوادگی بیمار *:</label>
+            <input type="text" id="aptPatientName" class="appointments-search-input" style="padding:10px 12px; font-size:13px;" required placeholder="مثال: علی محمدی">
+          </div>
+          <div>
+            <label for="aptPatientPhone" style="display:block; font-size:12.2px; font-weight:800; color:var(--text-pure); margin-bottom:5px;">شماره موبایل (جهت پیامک نوبت) *:</label>
+            <input type="tel" id="aptPatientPhone" class="appointments-search-input" style="padding:10px 12px; font-size:13px; direction:ltr; text-align:right;" required placeholder="0912...">
+          </div>
+        </div>
+
+        <div style="margin-bottom:16px;">
+          <label for="aptPatientNotes" style="display:block; font-size:12.2px; font-weight:800; color:var(--text-pure); margin-bottom:5px;">کد ملی یا توضیحات تکمیلی (اختیاری):</label>
+          <input type="text" id="aptPatientNotes" class="appointments-search-input" style="padding:10px 12px; font-size:13px;" placeholder="کد ملی جهت ثبت نسخه الکترونیک بیمه یا شرح کوتاه علائم">
+        </div>
+
+        <div class="apt-modal-actions">
+          <button type="button" class="btn btn-secondary" onclick="closeClinicBookingModal()">انصراف</button>
+          <button type="submit" class="btn btn-primary" id="aptSubmitBtn" style="padding:11px 24px;">
+            <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>تایید و ثبت نهایی نوبت مطب</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Step 2: Confirmation Receipt -->
+      <div id="clinicBookingSuccess" style="display:none; text-align:center; padding:12px 4px;">
+        <div style="width:60px; height:60px; border-radius:50%; background:rgba(5,150,105,0.14); color:var(--brand-emerald-vital); display:flex; align-items:center; justify-content:center; margin:0 auto 14px;">
+          <svg class="svg-icon" style="width:30px;height:30px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <h4 style="margin:0 0 6px; font-size:18px; font-weight:900; color:var(--text-pure);">نوبت مطب شما با موفقیت ثبت شد!</h4>
+        <p style="margin:0 0 16px; font-size:13px; color:var(--text-secondary);">پیامک یادآور و مشخصات نوبت برای شماره همراه شما ارسال گردید.</p>
+        <div id="clinicBookingReceiptBox" style="text-align:right; padding:16px; border-radius:14px; background:var(--bg-surface-secondary); border:1.5px dashed rgba(5,150,105,0.38); font-size:13px; line-height:1.9; margin-bottom:18px;"></div>
+        <button type="button" class="btn btn-primary" style="width:100%; justify-content:center;" onclick="closeClinicBookingModal()">متوجه شدم و بستن</button>
+      </div>
+    </div>
+  </div>
+
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <div class="footer-brand-emblem">
+              <img src="/pezeshkon-logo.svg?v=20261104" alt="لوگوی پزشکآن PEZESHK-ON" width="38" height="38"/>
+            </div>
+            <div>
+              <h4 style="margin:0; font-size:18px; line-height:1.2;">اکوسیستم سلامت دیجیتال پزشکآن</h4>
+              <span dir="ltr" style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:var(--brand-primary); letter-spacing:1.2px;">PEZESHK-ON ECOSYSTEM</span>
+            </div>
+          </div>
+          <p style="color:var(--text-secondary); line-height:1.9; max-width:440px;">
+            پلتفرم پیشرو و دانش‌بنیان مدیریت درمان، پرونده الکترونیک سلامت (EMR)، اتوماسیون مطب و مجله سلامت بالینی. طراحی‌شده با رعایت دقیق‌ترین استانداردهای حریم خصوصی و امنیت داده‌های پزشکی.
+          </p>
+          <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap;">
+            <span style="background:var(--signal-cyan-bg); color:var(--signal-cyan); border:1px solid var(--signal-cyan-border); padding:4px 10px; border-radius:6px; font-size:11.5px; font-weight:700;">تاییدیه نظام پزشکی</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>خدمات و ماژول‌های بالینی</h4>
+          <ul class="footer-links">
+            <li><a href="/packages">پکیج‌ها و تعرفه‌ها</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>آموزش و رسانه سلامت</h4>
+          <ul class="footer-links">
+            <li><a href="/mag">مجله سلامت پزشکآن</a></li>
+            <li><a href="/mag#pillars">دپارتمان‌های ۹‌گانه تخصصی</a></li>
+            <li><a href="/doctors">پزشکان پزشکآن</a></li>
+            <li><a href="/tutorials">راهنما و آموزش سامانه</a></li>
+            <li><a href="/features">قابلیت‌ها و پنل منشی</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>ارتباط و پشتیبانی</h4>
+          <ul class="footer-links">
+            <li><a href="/contact">تماس با مرکز ارتباط پزشکان</a></li>
+            <li><a href="/about">درباره ما و اعضای هیئت علمی</a></li>
+            <li><a href="/start">درخواست دمو و شروع همکاری</a></li>
+            <li><span style="color:var(--text-muted);">تلفن ۲۴ ساعته:</span> <a href="tel:09102626113" style="color:inherit; text-decoration:none;"><strong dir="ltr" style="color:var(--text-pure); font-variant-numeric:tabular-nums;">۰۹۱۰۲۶۲۶۱۱۳</strong></a></li>
+            <li><span style="color:var(--text-muted);">دفتر مرکزی:</span> کرج عظیمیه میدان کوهنورد</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;"><span>© تمامی حقوق مادی و معنوی متعلق به شرکت دانش‌بنیان سلامت دیجیتال پزشکآن است.</span><span style="opacity:0.4;">|</span><span>طراحی شده توسط <a href="https://onsupp.com/" rel="noopener" style="color:var(--brand-primary); font-weight:700; text-decoration:none;" target="_blank">onsupp.com</a></span></div>
+        <div style="display:flex; gap:16px;">
+          <a href="/about">قوانین و محرمانگی PHI</a>
+          <span>•</span>
+          <a href="/contact">سلب مسئولیت پزشکی</a>
+          <span>•</span>
+          <a href="/mag">مجله سلامت بالینی</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/three.min.js"></script>
+  <script src="/gsap.min.js"></script>
+  <script src="/lenis.min.js"></script>
+  <script src="/shared.js?v=20261029v20" defer></script>
+  <script>
+    // Default Fallback Doctors List (Synced with /api/doctors and mag/content/doctors.json)
+    const CLINICAL_DOC_SVG = '<svg class="svg-icon" style="width:26px;height:26px;color:var(--brand-primary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>';
+    const DEFAULT_CLINIC_DOCTORS = [
+      {
+        id: "dr-radmanesh",
+        name: "دکتر مهران رادمنش",
+        title: "متخصص جراحی مغز، اعصاب و ستون فقرات",
+        mcNumber: "۱۱۴۲۸۵",
+        dept: "کلینیک طب فیزیکی و توانبخشی",
+        rating: "۴.۹",
+        reviewsCount: 412,
+        avatar: "/mag/uploads/doctors/dr-radmanesh.webp",
+        available: "امروز - ساعت ۱۷:۳۰",
+        workHours: "شنبه تا چهارشنبه - ۱۶:۰۰ الی ۲۰:۳۰",
+        address: "تهران، خیابان ولیعصر، نرسیده به میدان ونک، ساختمان پزشکان نگین، طبقه ۴",
+        phone: "۰۲۱-۸۸۸۸۵۴۲۱",
+        timeSlots: ["۱۶:۳۰", "۱۷:۰۰", "۱۷:۳۰", "۱۸:۰۰", "۱۸:۳۰", "۱۹:۰۰", "۱۹:۳۰", "۲۰:۰۰"],
+        services: ["ویزیت حضوری", "مشاوره آنلاین تصویری", "بررسی ام‌آر‌آی"]
+      },
+      {
+        id: "dr-tabatabaei",
+        name: "دکتر سارا طباطبایی",
+        title: "فوق‌تخصص گوارش، کبد و متابولیسم",
+        mcNumber: "۹۸۴۱۲",
+        dept: "کلینیک تغذیه بالینی و گوارش",
+        rating: "۴.۸",
+        reviewsCount: 328,
+        avatar: "/mag/uploads/doctors/dr-tabatabaei.webp",
+        available: "فردا - ساعت ۱۰:۰۰",
+        workHours: "یکشنبه، سه‌شنبه و پنجشنبه - ۰۹:۳۰ الی ۱۴:۰۰",
+        address: "تهران، بلوار کشاورز، جنب بیمارستان پارس، کلینیک تخصصی سلامت، طبقه ۲",
+        phone: "۰۲۱-۸۸۹۶۳۲۱۰",
+        timeSlots: ["۰۹:۳۰", "۱۰:۰۰", "۱۰:۳۰", "۱۱:۰۰", "۱۱:۳۰", "۱۲:۰۰", "۱۲:۳۰", "۱۳:۰۰"],
+        services: ["ویزیت حضوری", "رژیم‌درمانی بالینی", "تفسیر آزمایش کبد"]
+      },
+      {
+        id: "dr-kiyani",
+        name: "دکتر نیلوفر کیانی",
+        title: "متخصص پوست، مو، زیبایی و لیزر",
+        mcNumber: "۱۲۶۵۳۰",
+        dept: "کلینیک تخصصی درماتولوژی",
+        rating: "۴.۹",
+        reviewsCount: 519,
+        avatar: "/mag/uploads/doctors/dr-kiyani.webp",
+        available: "امروز - ساعت ۱۸:۱۵",
+        workHours: "شنبه تا چهارشنبه - ۱۵:۰۰ الی ۲۰:۰۰",
+        address: "تهران، زعفرانیه، خیابان مقدس اردبیلی، پلاک ۵۴، واحد ۹",
+        phone: "۰۲۱-۲۲۰۴۸۷۶۵",
+        timeSlots: ["۱۵:۳۰", "۱۶:۱۵", "۱۷:۰۰", "۱۷:۴۵", "۱۸:۱۵", "۱۹:۰۰", "۱۹:۳۰"],
+        services: ["ویزیت حضوری", "مشاوره تلفنی", "پایش اسکن پوستی"]
+      },
+      {
+        id: "dr-farahmand",
+        name: "دکتر کامران فرهمند",
+        title: "متخصص اعصاب و روان (روانپزشک)",
+        mcNumber: "۸۹۳۰۴",
+        dept: "دپارتمان سلامت روان و خواب",
+        rating: "۴.۹",
+        reviewsCount: 276,
+        avatar: "/mag/uploads/doctors/dr-farahmand.webp",
+        available: "امروز - ساعت ۱۹:۰۰",
+        workHours: "شنبه تا پنجشنبه - ۱۶:۰۰ الی ۲۱:۰۰",
+        address: "تهران، شهرک غرب، بلوار فرحزادی، تقاطع دریا، مجتمع پزشکی ایرانیان، طبقه ۵",
+        phone: "۰۲۱-۸۸۵۶۴۱۲۰",
+        timeSlots: ["۱۶:۰۰", "۱۷:۰۰", "۱۸:۰۰", "۱۹:۰۰", "۲۰:۰۰"],
+        services: ["مشاوره تصویری خصوصی", "ویزیت حضوری", "درمان اختلالات خواب"]
+      },
+      {
+        id: "dr-parsa",
+        name: "دکتر امیرحسین پارسا",
+        title: "فوق‌تخصص قلب و عروق و فشار خون",
+        mcNumber: "۱۰۵۷۲۰",
+        dept: "مرکز قلب و عروق پزشکآن",
+        rating: "۵.۰",
+        reviewsCount: 640,
+        avatar: "/mag/uploads/doctors/dr-parsa.webp",
+        available: "فردا - ساعت ۱۶:۰۰",
+        workHours: "شنبه، دوشنبه و چهارشنبه - ۱۵:۳۰ الی ۲۰:۳۰",
+        address: "تهران، خیابان شریعتی، بالاتر از میرداماد، روبروی مترو شریعتی، ساختمان پزشکان سینا",
+        phone: "۰۲۱-۲۲۸۸۹۹۱۱",
+        timeSlots: ["۱۵:۳۰", "۱۶:۰۰", "۱۶:۳۰", "۱۷:۰۰", "۱۷:۳۰", "۱۸:۰۰", "۱۸:۳۰", "۱۹:۰۰", "۱۹:۳۰"],
+        services: ["ویزیت حضوری و اکو", "مشاوره فوری نوار قلب", "تنظیم داروهای فشارخون"]
+      },
+      {
+        id: "dr-tavakoli",
+        name: "دکتر سارا توکلی",
+        title: "فوق تخصص پریناتولوژی و جراح زنان و زایمان",
+        mcNumber: "۹۸۳۴۱",
+        dept: "مرکز جامع سلامت مادر و جنین بیمارستان",
+        rating: "۵.۰",
+        reviewsCount: 240,
+        avatar: "/mag/uploads/doctors/dr-tavakoli.webp",
+        available: "فردا - ساعت ۱۰:۰۰",
+        workHours: "یکشنبه تا پنجشنبه - ۰۹:۰۰ الی ۱۴:۰۰",
+        address: "تهران، خیابان شریعتی، بالاتر از پل رومی، مرکز جامع سلامت مادر و جنین، طبقه ۲",
+        phone: "۰۲۱-۲۲۰۰۳۳۱۱",
+        timeSlots: ["۰۹:۳۰", "۱۰:۰۰", "۱۰:۳۰", "۱۱:۰۰", "۱۱:۳۰", "۱۲:۰۰", "۱۲:۳۰", "۱۳:۰۰"],
+        services: ["ویزیت حضوری", "مشاوره آنلاین تصویری", "تفسیر سونوگرافی آنومالی"]
+      },
+      {
+        id: "dr-bahrami",
+        name: "دکتر ماندانا بهرامی",
+        title: "متخصص بیماری‌های کودکان و نوزادان (اطفال)",
+        mcNumber: "۱۰۸۷۱۵",
+        dept: "دپارتمان تخصصی سلامت، رشد و مراقبت کودکان",
+        rating: "۴.۹",
+        reviewsCount: 385,
+        avatar: "/mag/uploads/doctors/dr-bahrami.webp",
+        available: "امروز - ساعت ۱۶:۳۰",
+        workHours: "شنبه تا چهارشنبه - ۱۵:۳۰ الی ۲۰:۰۰",
+        address: "تهران، میدان ونک، ابتدای خیابان ملاصدرا، ساختمان پزشکان بوعلی، طبقه ۳",
+        phone: "۰۲۱-۸۸۷۷۶۶۵۵",
+        timeSlots: ["۱۶:۰۰", "۱۶:۳۰", "۱۷:۰۰", "۱۷:۳۰", "۱۸:۰۰", "۱۸:۳۰"],
+        services: ["ویزیت حضوری", "مشاوره رشد و تغذیه", "پایش دوره‌ای نوزاد"]
+      },
+      {
+        id: "dr-yousefi",
+        name: "دکتر ناصح یوسفی",
+        title: "متخصص طب فیزیکی، توانبخشی و الکترودیاگنوزیس",
+        mcNumber: "۱۱۹۴۳۲",
+        dept: "کلینیک تخصصی طب فیزیکی و توانبخشی",
+        rating: "۴.۹",
+        reviewsCount: 310,
+        avatar: "/mag/uploads/doctors/dr-yousefi.webp",
+        available: "امروز - ساعت ۱۷:۰۰",
+        workHours: "شنبه تا چهارشنبه - ۱۶:۰۰ الی ۲۱:۰۰",
+        address: "تهران، خیابان مطهری، خیابان فجر، ساختمان پزشکان سنایی، واحد ۸",
+        phone: "۰۲۱-۸۸۳۱۴۲۱۰",
+        timeSlots: ["۱۶:۳۰", "۱۷:۰۰", "۱۷:۳۰", "۱۸:۰۰", "۱۸:۳۰", "۱۹:۰۰"],
+        services: ["ویزیت حضوری", "نوار عصب و عضله EMG/NCV", "تزریق پی‌آر‌پی و اوزون"]
+      },
+      {
+        id: "dr-mohammadi",
+        name: "دکتر الهام محمدی",
+        title: "فلوشیپ فوق‌تخصصی لاپاراسکوپی و جراحی چاقی",
+        mcNumber: "۱۰۱۵۸۰",
+        dept: "دپارتمان جراحی‌های متابولیک و لاغری",
+        rating: "۴.۹",
+        reviewsCount: 420,
+        avatar: "/mag/uploads/doctors/dr-mohammadi.webp",
+        available: "فردا - ساعت ۱۱:۰۰",
+        workHours: "یکشنبه و سه‌شنبه - ۱۰:۰۰ الی ۱۵:۰۰",
+        address: "تهران، شهرک غرب، بلوار دادمان، مجتمع پزشکی بهاران، طبقه ۴",
+        phone: "۰۲۱-۸۸۳۷۲۱۵۰",
+        timeSlots: ["۱۰:۳۰", "۱۱:۰۰", "۱۱:۳۰", "۱۲:۰۰", "۱۲:۳۰", "۱۳:۰۰"],
+        services: ["ویزیت حضوری", "مشاوره اسلیو و بای‌پس", "ارزیابی شاخص BMI"]
+      },
+      {
+        id: "dr-parsa-sina",
+        name: "دکتر سینا پارسا",
+        title: "دکترای داروسازی بالینی و مشاور تداخلات دارویی",
+        mcNumber: "۱۴۵۲۰",
+        dept: "سامانه پایش نسخه و مشاوره اطلاعات دارویی",
+        rating: "۵.۰",
+        reviewsCount: 195,
+        avatar: "/mag/uploads/doctors/dr-parsa-sina.webp",
+        available: "امروز - ساعت ۱۸:۰۰",
+        workHours: "همه‌روزه - ۱۶:۰۰ الی ۲۲:۰۰",
+        address: "کرج عظیمیه میدان کوهنورد، کلینیک جامع سلامت پزشکآن",
+        phone: "۰۹۱۰۲۶۲۶۱۱۳",
+        timeSlots: ["۱۶:۳۰", "۱۷:۰۰", "۱۷:۳۰", "۱۸:۰۰", "۱۸:۳۰", "۱۹:۰۰", "۱۹:۳۰", "۲۰:۰۰"],
+        services: ["مشاوره آنلاین دارویی", "بررسی تداخلات دارویی", "تنظیم رژیم دارویی سالمندان"]
+      }
+    ];
+
+    // فهرست واقعی مطب‌ها از اپ (/api/doctors → API عمومی اپ). داده‌ی نمونه‌ی بالا دیگر نمایش داده نمی‌شود
+    // تا بیمار هرگز پزشک ساختگی یا ساعت ساختگی نبیند.
+    let CLINIC_DOCTORS = [];
+    const APT_CACHE_KEY = 'pezeshkan_app_doctors_v2';
+    const APP_BASE_URL = 'https://app.pezeshk-on.ir';
+    let currentAptFilter = 'all';
+    let selectedSlotByDoc = {};
+
+    const SPECIALTY_GROUPS = {
+      'مغز و اعصاب': ['مغز', 'اعصاب', 'ستون فقرات', 'دیسک', 'نورولوژی', 'نوروسرجری'],
+      'ستون فقرات': ['ستون فقرات', 'دیسک', 'مغز', 'اعصاب', 'طب فیزیکی', 'توانبخشی', 'کمر'],
+      'توانبخشی': ['توانبخشی', 'طب فیزیکی', 'الکترودیاگنوزیس', 'فیزیوتراپی', 'ستون فقرات', 'درد'],
+      'قلب': ['قلب', 'عروق', 'آنژیوپلاستی', 'فشار خون', 'اکو', 'هولتر', 'دیابت', 'غدد', 'متابولیسم'],
+      'زنان': ['زنان', 'زایمان', 'مادر', 'جنین', 'پریناتولوژی', 'بارداری', 'نازایی', 'ivf'],
+      'کودکان': ['کودک', 'کودکان', 'نوزاد', 'نوزادان', 'اطفال', 'رشد'],
+      'گوارش': ['گوارش', 'کبد', 'معده', 'روده', 'کولونوسکوپی', 'آندوسکوپی'],
+      'پوست': ['پوست', 'مو', 'زیبایی', 'لیزر', 'درماتولوژی'],
+      'جراحی': ['جراحی', 'لاغری', 'لاپاراسکوپی', 'چاقی', 'متابولیک'],
+      'داروسازی': ['دارو', 'داروسازی', 'داروشناسی', 'نسخه', 'تداخلات دارویی'],
+      'آزمایشگاه': ['آزمایشگاه', 'پاتولوژی', 'ژنتیک', 'پاتوبیولوژی'],
+      'اورژانس': ['اورژانس', 'تروما', 'احیا', 'تریاژ'],
+      'روانپزشک': ['روانپزشک', 'اعصاب و روان', 'سلامت روان', 'خواب', 'روانشناس']
+    };
+
+    function escAptHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function docMatchesFilter(doc, filter) {
+      if (!filter || filter === 'all') return true;
+
+      const hay = [
+        doc.name,
+        doc.title,
+        doc.dept,
+        doc.address,
+        doc.mcNumber,
+        ...(Array.isArray(doc.services) ? doc.services : [])
+      ].join(' ').toLowerCase();
+
+      // فیلترهای نوع ویزیت
+      if (filter === 'ویزیت حضوری') {
+        return hay.includes('حضوری') || !hay.includes('صرفاً آنلاین');
+      }
+      if (filter === 'مشاوره') {
+        return hay.includes('مشاوره') || hay.includes('آنلاین') || hay.includes('تصویری');
+      }
+
+      // مطابقت مستقیم
+      if (hay.includes(filter.toLowerCase())) return true;
+
+      // بررسی توکن‌های گروه تخصصی
+      const tokens = SPECIALTY_GROUPS[filter] || [];
+      for (const token of tokens) {
+        if (hay.includes(token.toLowerCase())) return true;
+      }
+
+      // بررسی معکوس در صورت وجود نام دپارتمان کامل
+      for (const [key, tokenList] of Object.entries(SPECIALTY_GROUPS)) {
+        if (filter.includes(key) || tokenList.some(t => filter.includes(t))) {
+          if (tokenList.some(t => hay.includes(t.toLowerCase()))) return true;
+        }
+      }
+
+      return false;
+    }
+
+    async function loadClinicDoctors() {
+      // 1. آخرین فهرست واقعی دریافت‌شده (فقط برای نمایش سریع؛ کلید قدیمی داده‌ی نمونه داشت و پاک می‌شود)
+      try {
+        localStorage.removeItem('pezeshkan_admin_doctors');
+        const localDocs = localStorage.getItem(APT_CACHE_KEY);
+        if (localDocs) {
+          const parsed = JSON.parse(localDocs);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            CLINIC_DOCTORS = parsed;
+          }
+        }
+      } catch (e) {}
+      if (CLINIC_DOCTORS.length) renderClinicDoctors();
+
+      // 2. دریافت زنده از /api/doctors (وب‌سایت آن را از API اپ می‌خواند)
+      try {
+        const res = await fetch('/api/doctors', { cache: 'no-store' });
+        if (res.ok) {
+          const serverDocs = await res.json();
+          if (Array.isArray(serverDocs)) {
+            CLINIC_DOCTORS = serverDocs;
+            try { localStorage.setItem(APT_CACHE_KEY, JSON.stringify(CLINIC_DOCTORS)); } catch (e) {}
+          }
+        }
+      } catch (err) {
+        console.warn('Using cached doctors list:', err);
+      }
+
+      renderClinicDoctors();
+      applyUrlParameters();
+    }
+
+    function setAptFilter(filterVal, options = {}) {
+      currentAptFilter = filterVal;
+
+      let matchedPill = null;
+      document.querySelectorAll('#aptFilterPills .apt-filter-pill').forEach(btn => {
+        const btnFilter = btn.getAttribute('data-filter');
+        const isMatch = (btnFilter === filterVal) ||
+          (filterVal !== 'all' && (btnFilter.includes(filterVal) || filterVal.includes(btnFilter)));
+        btn.classList.toggle('active', isMatch);
+        if (isMatch && !matchedPill) matchedPill = btn;
+      });
+
+      renderClinicDoctors();
+
+      const label = options.label || (matchedPill ? matchedPill.textContent.trim() : filterVal);
+      if (filterVal !== 'all') {
+        showActiveFilterBanner(label);
+      } else {
+        hideActiveFilterBanner();
+      }
+
+      if (options.smoothScroll) {
+        scrollToDoctorsSection();
+      }
+    }
+
+    function showActiveFilterBanner(label) {
+      const banner = document.getElementById('aptActiveFilterNotice');
+      if (!banner) return;
+      banner.innerHTML = `
+        <div class="apt-filter-notice-content">
+          <div class="apt-filter-notice-badge">
+            <svg style="width:15px;height:15px;color:var(--brand-primary);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>فیلتر خودکار دپارتمان:</span>
+          </div>
+          <div class="apt-filter-notice-title">
+            نمایش پزشکان متخصص <strong>«${escAptHtml(label)}»</strong>
+          </div>
+        </div>
+        <button type="button" class="apt-clear-filter-btn" onclick="clearAptSpecialtyFilter()">
+          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          <span>مشاهده همه پزشکان</span>
+        </button>
+      `;
+      banner.style.display = 'flex';
+    }
+
+    function hideActiveFilterBanner() {
+      const banner = document.getElementById('aptActiveFilterNotice');
+      if (banner) banner.style.display = 'none';
+    }
+
+    function clearAptSpecialtyFilter() {
+      const searchInput = document.getElementById('aptSearchInput');
+      if (searchInput) searchInput.value = '';
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState({}, document.title, window.location.pathname);
+      }
+      setAptFilter('all');
+    }
+
+    function scrollToDoctorsSection() {
+      setTimeout(() => {
+        const el = document.getElementById('aptActiveFilterNotice') || document.querySelector('.appointments-search-bar') || document.getElementById('appointmentsDoctorsGrid');
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }, 150);
+    }
+
+    function applyUrlParameters() {
+      const params = new URLSearchParams(window.location.search);
+      const specialty = params.get('specialty') || params.get('dept') || params.get('cat') || params.get('category');
+      const doctor = params.get('doctor') || params.get('doc');
+      const q = params.get('q') || params.get('search');
+
+      if (doctor) {
+        const matchedDoc = CLINIC_DOCTORS.find(d => d.id === doctor || (d.name && d.name.includes(doctor)));
+        if (matchedDoc) {
+          const searchInput = document.getElementById('aptSearchInput');
+          if (searchInput) searchInput.value = matchedDoc.name;
+          renderClinicDoctors();
+          showActiveFilterBanner(`نوبت‌دهی آنلاین: ${matchedDoc.name} (${matchedDoc.title || matchedDoc.dept})`);
+          scrollToDoctorsSection();
+          return;
+        }
+      }
+
+      if (q) {
+        const searchInput = document.getElementById('aptSearchInput');
+        if (searchInput) searchInput.value = q;
+      }
+
+      if (specialty) {
+        let resolvedFilter = 'all';
+        for (const [key, tokens] of Object.entries(SPECIALTY_GROUPS)) {
+          if (key === specialty || specialty.includes(key) || tokens.some(t => specialty.includes(t))) {
+            resolvedFilter = key;
+            break;
+          }
+        }
+        if (resolvedFilter === 'all') {
+          resolvedFilter = specialty;
+        }
+        const deptParam = params.get('dept');
+        const displayLabel = deptParam || specialty;
+        setAptFilter(resolvedFilter, { label: displayLabel, smoothScroll: true });
+      }
+    }
+
+    function onAptSearchChange() {
+      renderClinicDoctors();
+    }
+
+    function selectCardTimeSlot(docId, slotVal, btnEl) {
+      selectedSlotByDoc[docId] = slotVal;
+      const card = document.getElementById('aptDocCard-' + docId);
+      if (card) {
+        card.querySelectorAll('.dbc-slot-btn').forEach(b => b.classList.remove('selected'));
+      }
+      if (btnEl) btnEl.classList.add('selected');
+    }
+
+    function renderClinicDoctors() {
+      const grid = document.getElementById('appointmentsDoctorsGrid');
+      const badge = document.getElementById('aptTotalCountBadge');
+      const searchInput = document.getElementById('aptSearchInput');
+      if (!grid) return;
+
+      const q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+
+      const filtered = CLINIC_DOCTORS.filter(doc => {
+        const hay = [
+          doc.name,
+          doc.title,
+          doc.dept,
+          doc.address,
+          doc.mcNumber,
+          ...(Array.isArray(doc.services) ? doc.services : [])
+        ].join(' ').toLowerCase();
+
+        if (!docMatchesFilter(doc, currentAptFilter)) {
+          return false;
+        }
+        if (q && !hay.includes(q)) {
+          return false;
+        }
+        return true;
+      });
+
+      if (badge) {
+        badge.textContent = `${filtered.length} پزشک آماده نوبت‌دهی`;
+      }
+
+      if (!filtered.length) {
+        grid.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align:center; padding:48px 20px; background:var(--bg-surface-primary); border:1.5px dashed var(--glass-border); border-radius:20px;">
+            <p style="font-size:15px; font-weight:800; color:var(--text-pure); margin:0 0 8px;">پزشکی با این مشخصات یافت نشد.</p>
+            <p style="font-size:13px; color:var(--text-secondary); margin:0 0 16px;">می‌توانید فیلتر تخصص را روی «همه پزشکان متخصص» قرار دهید یا عبارت دیگری را جستجو کنید.</p>
+            <button type="button" class="btn btn-secondary" onclick="document.getElementById('aptSearchInput').value=''; setAptFilter('all');">نمایش همه پزشکان</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(doc => {
+        // نوبت‌های خالی واقعی از اپ؛ کلیک روی هر کدام به صفحه‌ی نوبت سریع همان مطب در اپ می‌رود
+        const nextSlots = Array.isArray(doc.nextSlots) ? doc.nextSlots : [];
+        const bookingUrl = doc.quickBookingUrl || (APP_BASE_URL + '/' + encodeURIComponent(doc.clinicSlug || doc.id) + '/quick-booking');
+        const toFaDigits = (s) => String(s || '').replace(/[0-9]/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+        const slotLabel = (s) => {
+          const parts = String(s.date || '').split('/');
+          const md = parts.length === 3 ? `${Number(parts[2])}/${Number(parts[1])}` : s.date;
+          return toFaDigits(`${md} - ${s.time}`);
+        };
+
+        const services = (Array.isArray(doc.services) && doc.services.length)
+          ? doc.services
+          : [];
+
+        const avatarStr = (doc.avatar && (doc.avatar.startsWith('http') || doc.avatar.startsWith('/') || doc.avatar.startsWith('data:image/')))
+          ? `<img src="${escAptHtml(doc.avatar)}" alt="${escAptHtml(doc.name)}" onerror="this.onerror=null; this.parentElement.innerHTML=CLINICAL_DOC_SVG;">`
+          : CLINICAL_DOC_SVG;
+
+        return `
+          <article class="doctor-booking-card" id="aptDocCard-${escAptHtml(doc.id)}">
+            <div>
+              <div class="dbc-top">
+                <div class="dbc-profile">
+                  <div class="dbc-avatar">${avatarStr}</div>
+                  <div>
+                    <div class="dbc-name-row">
+                      <h2 class="dbc-name">${doc.profileUrl ? `<a href="${escAptHtml(doc.profileUrl)}" style="color:inherit;text-decoration:none;">${escAptHtml(doc.name)}</a>` : escAptHtml(doc.name)}</h2>
+                      ${doc.mcNumber ? `<span class="dbc-mc-badge">
+                        <svg style="width:12px;height:12px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                        <span>نظام پزشکی: ${escAptHtml(doc.mcNumber)}</span>
+                      </span>` : ''}
+                    </div>
+                    <p class="dbc-specialty">${escAptHtml(doc.title || 'پزشک متخصص')}</p>
+                    ${doc.clinicName && doc.clinicName !== doc.name ? `<p class="dbc-dept">${escAptHtml(doc.clinicName)}</p>` : ''}
+                  </div>
+                </div>
+                ${(doc.rating && doc.reviewsCount) ? `<div class="dbc-rating-box" title="امتیاز رضایت مراجعین">
+                  <span style="display:inline-flex;align-items:center;gap:4px;"><svg style="width:13px;height:13px;fill:currentColor;" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg> ${escAptHtml(doc.rating)}</span>
+                  <span style="opacity:0.75; font-weight:600; font-variant-numeric:tabular-nums;">(${escAptHtml(doc.reviewsCount)} نظر)</span>
+                </div>` : ''}
+              </div>
+
+              <div class="dbc-meta-list" style="margin-top:16px;">
+                ${doc.address ? `<div class="dbc-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <div><strong>آدرس مطب:</strong> ${escAptHtml(doc.address)}</div>
+                </div>` : ''}
+                ${doc.workHours ? `<div class="dbc-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  <div><strong>ساعات حضور در مطب:</strong> ${escAptHtml(doc.workHours)}</div>
+                </div>` : ''}
+                ${doc.phone ? `<div class="dbc-meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <div><strong>تلفن مطب:</strong> <span class="val" style="direction:ltr; display:inline-block;">${escAptHtml(doc.phone)}</span></div>
+                </div>` : ''}
+              </div>
+
+              ${services.length ? `<div class="dbc-services-row" style="margin-top:12px;">
+                ${services.map(s => `<span class="dbc-service-tag">${escAptHtml(s)}</span>`).join('')}
+              </div>` : ''}
+            </div>
+
+            <div>
+              <div class="dbc-slots-wrap">
+                <div class="dbc-slots-header">
+                  <span>نوبت‌های خالی مطب:</span>
+                  <span class="dbc-slots-avail">
+                    ${nextSlots.length ? `<span class="status-pulse-dot" style="width:7px;height:7px;"></span>
+                    <span>اولین نوبت خالی: ${escAptHtml(slotLabel(nextSlots[0]))}</span>` : `<span>برای دیدن روزها و ساعت‌ها وارد صفحه‌ی نوبت‌دهی شوید</span>`}
+                  </span>
+                </div>
+                ${nextSlots.length ? `<div class="dbc-slots-grid">
+                  ${nextSlots.map(s => `
+                    <a class="dbc-slot-btn" href="${escAptHtml(bookingUrl)}" target="_blank" rel="noopener" style="text-decoration:none; text-align:center;">
+                      ${escAptHtml(slotLabel(s))}
+                    </a>
+                  `).join('')}
+                </div>` : ''}
+              </div>
+
+              <div class="dbc-footer" style="margin-top:16px;">
+                <a href="${escAptHtml(bookingUrl)}" target="_blank" rel="noopener" class="btn btn-primary" style="flex:1; justify-content:center; gap:8px; padding:12px 18px; text-decoration:none;">
+                  <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                  <span>دریافت نوبت</span>
+                </a>
+                ${doc.phone ? `<a href="tel:${escAptHtml(String(doc.phone).replace(/[^0-9+]/g, ''))}" class="btn btn-secondary" style="padding:12px 16px; justify-content:center;" title="تماس تلفنی با مطب">
+                  <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  <span>تماس با مطب</span>
+                </a>` : ''}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function openClinicBookingModal(docId) {
+      const doc = CLINIC_DOCTORS.find(d => d.id === docId);
+      if (!doc) return;
+
+      const modal = document.getElementById('clinicBookingModalBackdrop');
+      const form = document.getElementById('clinicBookingForm');
+      const successBox = document.getElementById('clinicBookingSuccess');
+      if (!modal || !form || !successBox) return;
+
+      form.style.display = 'block';
+      successBox.style.display = 'none';
+
+      document.getElementById('aptFormDocId').value = doc.id;
+      document.getElementById('aptModalTitle').textContent = `رزرو نوبت مطب ${doc.name}`;
+      document.getElementById('aptModalDocSub').textContent = `${doc.title || doc.dept} • نظام پزشکی: ${doc.mcNumber || 'معتبر'}`;
+      document.getElementById('aptModalDocAvatar').innerHTML = (doc.avatar && (doc.avatar.startsWith('http') || doc.avatar.startsWith('/')))
+        ? `<img src="${escAptHtml(doc.avatar)}" alt="${escAptHtml(doc.name)}" style="width:100%;height:100%;object-fit:cover;border-radius:12px;">`
+        : CLINICAL_DOC_SVG;
+
+      document.getElementById('aptModalClinicInfo').innerHTML = `
+        <div><strong>آدرس مطب:</strong> ${escAptHtml(doc.address)}</div>
+        <div><strong>ساعات کاری:</strong> ${escAptHtml(doc.workHours)} &nbsp;|&nbsp; <strong>تلفن:</strong> ${escAptHtml(doc.phone)}</div>
+      `;
+
+      const slots = (Array.isArray(doc.timeSlots) && doc.timeSlots.length)
+        ? doc.timeSlots
+        : ['۱۶:۳۰', '۱۷:۰۰', '۱۷:۳۰', '۱۸:۰۰', '۱۸:۳۰'];
+      const chosenSlot = selectedSlotByDoc[doc.id] || slots[0];
+      document.getElementById('aptSelectedSlot').value = chosenSlot;
+
+      const slotsContainer = document.getElementById('aptModalSlotsList');
+      slotsContainer.innerHTML = slots.map(s => `
+        <button type="button" class="dbc-slot-btn ${s === chosenSlot ? 'selected' : ''}" onclick="selectModalSlot('${escAptHtml(doc.id)}', '${escAptHtml(s)}', this)">
+          ${escAptHtml(s)}
+        </button>
+      `).join('');
+
+      const services = (Array.isArray(doc.services) && doc.services.length)
+        ? doc.services
+        : ['ویزیت حضوری مطب', 'مشاوره آنلاین'];
+      const visitSelect = document.getElementById('aptVisitType');
+      visitSelect.innerHTML = services.map(srv => `<option value="${escAptHtml(srv)}">${escAptHtml(srv)}</option>`).join('');
+
+      modal.classList.add('is-open');
+    }
+
+    function selectModalSlot(docId, slotVal, btnEl) {
+      selectedSlotByDoc[docId] = slotVal;
+      document.getElementById('aptSelectedSlot').value = slotVal;
+      document.querySelectorAll('#aptModalSlotsList .dbc-slot-btn').forEach(b => b.classList.remove('selected'));
+      if (btnEl) btnEl.classList.add('selected');
+      renderClinicDoctors();
+    }
+
+    function closeClinicBookingModal() {
+      const modal = document.getElementById('clinicBookingModalBackdrop');
+      if (modal) modal.classList.remove('is-open');
+    }
+
+    async function submitClinicBooking(e) {
+      e.preventDefault();
+      const docId = document.getElementById('aptFormDocId').value;
+      const doc = CLINIC_DOCTORS.find(d => d.id === docId);
+      if (!doc) return;
+
+      const slot = document.getElementById('aptSelectedSlot').value || '۱۷:۰۰';
+      const visitType = document.getElementById('aptVisitType').value || 'ویزیت حضوری مطب';
+      const patientName = document.getElementById('aptPatientName').value.trim();
+      const patientPhone = document.getElementById('aptPatientPhone').value.trim();
+      const notes = document.getElementById('aptPatientNotes').value.trim();
+
+      const btn = document.getElementById('aptSubmitBtn');
+      if (btn) btn.disabled = true;
+
+      let trackingCode = 'PZ-' + Math.floor(100000 + Math.random() * 900000);
+
+      try {
+        const res = await fetch('/api/appointments', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            doctorId: doc.id,
+            doctorName: doc.name,
+            patientName,
+            patientPhone,
+            visitType,
+            timeSlot: slot,
+            notes
+          })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.trackingCode) trackingCode = data.trackingCode;
+        }
+      } catch (err) {}
+
+      if (btn) btn.disabled = false;
+
+      document.getElementById('clinicBookingForm').style.display = 'none';
+      const receiptBox = document.getElementById('clinicBookingReceiptBox');
+      receiptBox.innerHTML = `
+        <div><strong>کد رهگیری نوبت:</strong> <span class="val" style="color:var(--brand-primary); font-weight:900;">${escAptHtml(trackingCode)}</span></div>
+        <div><strong>پزشک معالج:</strong> ${escAptHtml(doc.name)} (${escAptHtml(doc.title || doc.dept)})</div>
+        <div><strong>نام مراجعه‌کننده:</strong> ${escAptHtml(patientName)} &nbsp;|&nbsp; <strong>موبایل:</strong> ${escAptHtml(patientPhone)}</div>
+        <div><strong>ساعت نوبت:</strong> ساعت ${escAptHtml(slot)} (${escAptHtml(visitType)})</div>
+        <div><strong>آدرس مطب:</strong> ${escAptHtml(doc.address)}</div>
+      `;
+      document.getElementById('clinicBookingSuccess').style.display = 'block';
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadClinicDoctors();
+      applyUrlParameters();
+    });
+  </script>
+</body>
+</html>

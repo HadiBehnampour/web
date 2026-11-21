@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>شروع همکاری و درخواست دمو | اکوسیستم سلامت دیجیتال پزشکآن</title>
+  <meta name="description" content="درخواست راه‌اندازی و دموی رایگان سامانه مدیریت مطب پزشکآن؛ با پاسخ به چند پرسش کوتاه، بهترین راهکار اختصاصی برای مطب یا درمانگاه خود را دریافت کنید.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://pezeshk-on.ir/start">
+
+  <!-- Favicon & PWA Manifest -->
+    <!-- Performance: Critical Font Preloads -->
+  <link rel="preload" href="/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=20261104">
+  <link rel="alternate icon" type="image/x-icon" href="/favicon.ico?v=20261104">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261104">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0070E0">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fa_IR">
+  <meta property="og:site_name" content="پزشکآن (Pezeshkan)">
+  <meta property="og:title" content="شروع همکاری و درخواست دمو | اکوسیستم سلامت دیجیتال پزشکآن">
+  <meta property="og:description" content="درخواست راه‌اندازی و دموی رایگان سامانه مدیریت مطب پزشکآن؛ با پاسخ به چند پرسش کوتاه، بهترین راهکار اختصاصی برای مطب یا درمانگاه خود را دریافت کنید.">
+  <meta property="og:url" content="https://pezeshk-on.ir/start">
+  <meta property="og:image" content="https://pezeshk-on.ir/pezeshkon-logo.png?v=20261104">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="شروع همکاری و درخواست دمو | اکوسیستم سلامت دیجیتال پزشکآن">
+  <meta name="twitter:description" content="درخواست راه‌اندازی و دموی رایگان سامانه مدیریت مطب پزشکآن؛ با پاسخ به چند پرسش کوتاه، بهترین راهکار اختصاصی برای مطب یا درمانگاه خود را دریافت کنید.">
+  <meta name="twitter:image" content="https://pezeshk-on.ir/pezeshkon-logo.png?v=20261104">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "شروع همکاری و ویزارد نیازسنجی پزشکآن",
+  "url": "https://pezeshk-on.ir/start",
+  "description": "ارزیابی اولیه و ثبت سفارش مشاوره استقرار نرم‌افزار مطب"
+}
+  </script>
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+  
+  <script>document.documentElement.setAttribute("data-theme","light");try{localStorage.setItem("pezeshkan_theme","light");}catch(e){}</script>
+  <link rel="stylesheet" href="/shared.css?v=20261029v20">
+</head>
+<body>
+
+  
+  <!-- Header Bar -->
+    <!-- Header Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="header-brand-cluster">
+        <a href="/" class="brand-wrap" title="صفحه اصلی پزشکآن (PEZESHK-ON)">
+          <div class="brand-logo-emblem">
+            <img src="/pezeshkon-logo.svg?v=20261104" alt="لوگوی پزشکآن PEZESHK-ON" width="38" height="38">
+          </div>
+          <div class="brand-text">
+            <div class="brand-title-row">
+              <span class="brand-title-fa">پزشکـــآن</span>
+              <span class="brand-wordmark-en">PEZESHK-ON</span>
+            </div>
+            <span class="brand-subtitle-fa">پلتفرم سلامت دیجیتال</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Desktop Nav (Axon-Style Role Accordions: مراجعان & پزشکان) -->
+      <ul class="main-nav">
+        <li><a href="/appointments" class="nav-link ">نوبت‌دهی مطب</a></li>
+<li><a class="nav-link" href="/mag">مجله سلامت</a></li>
+        <!-- 1. فهرست آکاردئونی مراجعان -->
+
+        <!-- 2. فهرست آکاردئونی پزشکان -->
+        <li class="nav-dropdown nav-dropdown-doctors" id="navDropdownDoctors">
+          <button type="button" class="nav-dropdown-trigger active" onclick="toggleDesktopDropdown(event, 'navDropdownDoctors')" aria-expanded="false">
+            
+            <span>برای پزشکان</span>
+            <svg class="svg-icon nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <a href="/packages" class="nav-dropdown-link">
+              <div class="nav-dropdown-icon">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+              </div>
+              <div class="nav-dropdown-text">
+                <strong>تعرفه‌ها و پلن‌های اشتراک</strong>
+                <span>بررسی پلن‌های مدیریت مطب و طرح ۳ ماه رایگان</span>
+              </div>
+            </a>
+            <a href="/start" class="nav-dropdown-link">
+              <div class="nav-dropdown-icon">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+              </div>
+              <div class="nav-dropdown-text">
+                <strong>ثبت‌نام و شروع همکاری پزشکان</strong>
+                <span>راه‌اندازی رایگان مطب هوشمند در کمتر از ۴۸ ساعت</span>
+              </div>
+            </a>
+            <a href="/download?role=doctors" class="nav-dropdown-link">
+              <div class="nav-dropdown-icon">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <div class="nav-dropdown-text">
+                <strong>دموی آنلاین پنل پزشکان</strong>
+                <span>مشاهده آنلاین و کار با محیط CRM و پرونده الکترونیک</span>
+              </div>
+            </a>
+          </div>
+        </li>
+        <!-- 2.5. فهرست آکاردئونی خدمات تخصصی کلینیکال -->
+
+        <!-- 3. نوبت‌دهی مطب -->
+
+        <!-- 4. صفحه کلی آموزش -->
+        <li><a class="nav-link" href="/packages">تعرفه و پلن‌ها</a></li>
+
+        <!-- 5. درباره ما و تماس با ما -->
+        <li><a href="/about" class="nav-link ">درباره ما</a></li>
+        <li><a href="/contact" class="nav-link ">ارتباط با ما</a></li>
+
+      </ul>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <a class="pez-shell-pill-download pez-shell-pill-demo" href="https://app.pezeshk-on.ir/demo" title="دریافت دموی زنده سامانه ابری پزشکآن">
+          <svg class="svg-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" style="width:14px;height:14px;flex-shrink:0;vertical-align:middle;" viewBox="0 0 24 24">
+            <rect height="14" rx="2" width="20" x="2" y="3"></rect>
+            <line x1="8" x2="16" y1="21" y2="21"></line>
+            <line x1="12" x2="12" y1="17" y2="21"></line>
+            <polygon fill="currentColor" points="10 7.5 15 10 10 12.5"></polygon>
+          </svg>
+          <span>دریافت دمو</span>
+        </a>
+        
+
+        <div class="header-auth-capsule">
+          <a href="javascript:void(0)" onclick="openLoginNotice('select')" class="auth-capsule-btn auth-combined-btn" title="ورود و ثبت‌نام در سامانه سلامت پزشکآن">
+            <svg class="svg-icon" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+            <span>ورود و ثبت‌نام</span>
+          </a>
+        </div>
+
+        <button type="button" class="mobile-menu-toggle" onclick="toggleMobileMenu()" title="منو" aria-label="منوی موبایل">
+          <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer (Axon-Style Role Accordions) -->
+  <div id="mobileNavDrawer" onclick="handleDrawerBackdropClick(event)">
+    <div class="drawer-content">
+      <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--glass-border); padding-bottom:14px;">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <div class="brand-logo-emblem" style="width:34px; height:34px; border-radius:9px;">
+            <img src="/pezeshkon-logo.svg?v=20261104" alt="لوگوی پزشکآن PEZESHK-ON" width="28" height="28">
+          </div>
+          <div style="display:flex; flex-direction:column;">
+            <span style="font-weight:900; color:var(--text-pure); font-size:15px; line-height:1.2;">پزشکـــآن</span>
+            <span style="font-family:var(--font-mono); font-size:9.5px; font-weight:700; color:var(--brand-primary); letter-spacing:0.8px;" dir="ltr">PEZESHK-ON</span>
+          </div>
+        </div>
+        <button type="button" onclick="toggleMobileMenu()" style="background:none; border:none; color:var(--text-muted); cursor:pointer; display:inline-flex; align-items:center; justify-content:center; width:32px; height:32px;" title="بستن منو" aria-label="بستن منو">
+          <svg class="svg-icon" style="width:20px; height:20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <ul class="drawer-nav-list">
+        <li><a href="/appointments" class="nav-link " style="font-weight:800;">نوبت‌دهی مطب (لیست پزشکان)</a></li>
+        <li><a href="/mag" class="nav-link nav-mag">مجله سلامت</a></li>
+        <li><a href="/" class="nav-link ">صفحه اصلی</a></li>
+
+
+        <!-- آکاردئون ۲: برای پزشکان -->
+        <li class="drawer-accordion drawer-accordion-doctors" id="drawerAccDoctors">
+          <button type="button" class="drawer-accordion-btn" onclick="toggleDrawerNavAccordion('drawerAccDoctors')">
+            <span class="drawer-accordion-title-wrap">
+              <span class="drawer-accordion-badge">
+                <svg class="svg-icon" style="width:16px;height:16px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
+              </span>
+              <span>برای پزشکان</span>
+            </span>
+            <svg class="svg-icon drawer-accordion-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="drawer-accordion-body">
+            <a href="/packages" class="drawer-sub-link ">
+              
+              <span>تعرفه‌ها و پلن‌های اشتراک</span>
+            </a>
+            <a href="/start" class="drawer-sub-link active">
+              
+              <span>ثبت‌نام و شروع همکاری پزشکان</span>
+            </a>
+            <a href="/download?role=doctors" class="drawer-sub-link">
+              
+              <span>دموی آنلاین پنل پزشکان</span>
+            </a>
+          </div>
+        </li>
+        <!-- آکاردئون ۳: خدمات تخصصی کلینیکال -->
+
+        <!-- لینک صفحه کلی آموزش و سایر صفحات مستقل -->
+        <li><a class="nav-link" href="/packages" style="font-weight:800;">تعرفه و پلن‌ها</a></li>
+        <li><a href="https://app.pezeshk-on.ir/demo" class="nav-link " style="color:var(--brand-primary); font-weight:800;">دریافت دموی سامانه ابری</a></li>
+        <li><a href="/about" class="nav-link ">درباره ما</a></li>
+        <li><a href="/contact" class="nav-link ">ارتباط با ما</a></li>
+      </ul>
+
+      <div style="margin-top:auto; display:flex; flex-direction:column; gap:10px; padding-top:16px; border-top:1px solid var(--glass-border);">
+        <div class="drawer-auth-cards">
+          <a href="javascript:void(0)" onclick="openLoginNotice('patient')" class="drawer-auth-card drawer-auth-patient">
+            <div class="drawer-auth-icon">
+              <svg class="svg-icon" style="width:18px;height:18px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="drawer-auth-info">
+              <strong>ورود مراجعان</strong>
+              <span>نوبت‌دهی آنلاین و پرونده پزشکی</span>
+            </div>
+          </a>
+          <a href="javascript:void(0)" onclick="openLoginNotice('doctor')" class="drawer-auth-card drawer-auth-doctor">
+            <div class="drawer-auth-icon">
+              <svg class="svg-icon" style="width:18px;height:18px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
+            </div>
+            <div class="drawer-auth-info">
+              <strong>ورود پزشکان</strong>
+              <span>مدیریت مطب و پرونده الکترونیک</span>
+            </div>
+          </a>
+        </div>
+        <a href="/start" class="btn btn-secondary" style="width:100%; justify-content:center; font-size:13px;">شروع همکاری و ۳ ماه رایگان ↗</a>
+      </div>
+    </div>
+  </div>
+    
+
+  <main>
+
+    
+  <section style="padding:48px 0 56px;">
+    <div class="container" style="max-width:860px;">
+      
+      <div class="section-title-wrap">
+        <h1 class="section-h2" style="font-size:30px;">در ۵ دقیقه بهترین پلن متناسب با مطب خود را پیدا کنید</h1>
+        <p class="section-sub">با پاسخ به ۴ سوال کوتاه، تیم فنی پزشکآن نسخه اختصاصی متناسب با تخصص شما را آماده و نصب می‌نماید.</p>
+      </div>
+
+      <div class="wizard-card panel-card">
+        
+        <!-- Live Visual Progress Track -->
+        <div class="wizard-progress-track">
+          <div id="wizardProgressBar" class="wizard-progress-bar" style="width: 25%;"></div>
+        </div>
+
+        <!-- Step 1: Specialty -->
+        <div id="wizardStep1" class="wizard-step">
+          <div class="wizard-step-header">
+            <span class="wizard-step-badge">گام ۱ از ۴: تخصص بالینی</span>
+            <span id="wizardProgressPercent" class="wizard-step-percent">۲۵٪</span>
+          </div>
+          <h3 class="wizard-step-title">زمینه و تخصص فعالیت مطب یا مرکز درمانی شما چیست؟</h3>
+          
+          <div class="grid-2" style="gap:12px; margin-bottom:24px;">
+            <label class="wizard-option-card">
+              <input type="radio" name="specialty" value="مغز و اعصاب و ستون فقرات" checked>
+              <strong>مغز، اعصاب و ستون فقرات</strong>
+            </label>
+            <label class="wizard-option-card">
+              <input type="radio" name="specialty" value="قلب و عروق و دیابت">
+              <strong>قلب، عروق و کنترل دیابت</strong>
+            </label>
+            <label class="wizard-option-card">
+              <input type="radio" name="specialty" value="ارتوپدی و توانبخشی">
+              <strong>ارتوپدی، مفاصل و فیزیوتراپی</strong>
+            </label>
+            <label class="wizard-option-card">
+              <input type="radio" name="specialty" value="زنان و زایمان">
+              <strong>زنان، زایمان و نازایی</strong>
+            </label>
+            <label class="wizard-option-card">
+              <input type="radio" name="specialty" value="پوست، مو و زیبایی">
+              <strong>پوست، مو و کلینیک زیبایی</strong>
+            </label>
+            <label class="wizard-option-card">
+              <input type="radio" name="specialty" value="سایر تخصص‌های بالینی">
+              <strong>سایر تخصص‌های بالینی و جراحی</strong>
+            </label>
+          </div>
+
+          <div class="wizard-nav-actions" style="justify-content:flex-end;">
+            <button type="button" class="wizard-btn-submit" onclick="nextWizardStep(2)">
+              <span>ادامه مرحله بعد</span>
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2: Patients Volume -->
+        <div id="wizardStep2" class="wizard-step" style="display:none;">
+          <div class="wizard-step-header">
+            <span class="wizard-step-badge">گام ۲ از ۴: حجم مراجعین</span>
+            <span class="wizard-step-percent">۵۰٪</span>
+          </div>
+          <h3 class="wizard-step-title">روزانه به طور میانگین چند بیمار ویزیت می‌فرمایید؟</h3>
+          
+          <div class="grid-3" style="gap:12px; margin-bottom:24px;">
+            <label class="wizard-option-card" style="flex-direction:column; text-align:center; padding:18px 14px;">
+              <input type="radio" name="patientsVolume" value="کمتر از ۲۰ بیمار" checked>
+              <div style="font-size:17px; font-weight:900; margin:8px 0 4px;">کمتر از ۲۰ بیمار</div>
+              <div style="font-size:12px; color:var(--text-muted);">مطب انفرادی</div>
+            </label>
+            <label class="wizard-option-card" style="flex-direction:column; text-align:center; padding:18px 14px;">
+              <input type="radio" name="patientsVolume" value="۲۰ تا ۶۰ بیمار">
+              <div style="font-size:17px; font-weight:900; margin:8px 0 4px;">۲۰ تا ۶۰ بیمار</div>
+              <div style="font-size:12px; color:var(--text-muted);">مطب شلوغ و پرمراجعه</div>
+            </label>
+            <label class="wizard-option-card" style="flex-direction:column; text-align:center; padding:18px 14px;">
+              <input type="radio" name="patientsVolume" value="بیش از ۶۰ بیمار">
+              <div style="font-size:17px; font-weight:900; margin:8px 0 4px;">بیش از ۶۰ بیمار</div>
+              <div style="font-size:12px; color:var(--text-muted);">کلینیک چندتخصصی</div>
+            </label>
+          </div>
+
+          <div class="wizard-nav-actions">
+            <button type="button" class="wizard-btn-back" onclick="nextWizardStep(1)">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:14px;height:14px;"><polyline points="9 18 15 12 9 6"/></svg>
+              <span>مرحله قبل</span>
+            </button>
+            <button type="button" class="wizard-btn-submit" onclick="nextWizardStep(3)">
+              <span>ادامه مرحله بعد</span>
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 3: Plan Selection & Clinical CRM Modules -->
+        <div id="wizardStep3" class="wizard-step" style="display:none;">
+          <div class="wizard-step-header">
+            <span class="wizard-step-badge">گام ۳ از ۴: انتخاب پلن و قابلیت‌های CRM</span>
+            <span class="wizard-step-percent">۷۵٪</span>
+          </div>
+          <h3 class="wizard-step-title">پلن مدنظر و قابلیت‌های کلینیکال مورد نیاز خود را تعیین فرمایید</h3>
+
+          <!-- Preselected Plan Banner (Active when navigating from Packages with ?plan=...) -->
+          <div id="wizardPreselectedBanner" class="wizard-preselected-banner" style="display:none;">
+            <div class="wizard-preselected-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            <div class="wizard-preselected-text">
+              <strong>پلن انتخابی شما: <span id="preselectedPlanName">طرح جامع حرفه‌ای (Pro)</span></strong>
+              <span>ماژول‌های کلینیکال و CRM متناسب با این پلن به‌صورت خودکار فعال شدند؛ در صورت تمایل می‌توانید آن را تغییر دهید.</span>
+            </div>
+          </div>
+
+          <!-- Standout 3-Month Free Trial Banner -->
+          <div class="wizard-trial-banner">
+            <div class="wizard-trial-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="wizard-trial-content">
+              <div class="wizard-trial-top">
+                <span class="wizard-trial-title">۳ ماه استفاده کاملاً رایگان و بدون ریسک (دسترسی کامل به ماژول‌ها)</span>
+                <span class="wizard-trial-pill-badge">پیشنهاد ویژه جشنواره</span>
+              </div>
+              <p class="wizard-trial-desc">
+                تمامی قابلیت‌های هوشمند، پرونده EMR و اتوماسیون مطب در ۹۰ روز نخست ۱۰۰٪ رایگان بوده و مبالغ زیر صرفاً از ماه چهارم محاسبه و دریافت می‌گردند.
+              </p>
+            </div>
+          </div>
+
+          <!-- Billing Cycle Segmented Capsule Toggle -->
+          <div class="wizard-billing-toggle-wrap">
+            <button type="button" id="wizardBillingAnnualBtn" class="wizard-billing-pill active" onclick="switchBillingCycle('annual')">
+              <span>پرداخت سالانه</span>
+              <span class="wizard-billing-discount">۱۷٪ تخفیف ویژه</span>
+            </button>
+            <button type="button" id="wizardBillingMonthlyBtn" class="wizard-billing-pill" onclick="switchBillingCycle('monthly')">
+              <span>پرداخت ماهانه</span>
+            </button>
+          </div>
+
+          <!-- 3-Tier Plan Grid -->
+          <div class="wizard-plan-grid">
+            <!-- 1. Starter Plan Card -->
+            <label class="wizard-plan-card" id="planCardStarter" onclick="selectPlan('starter')">
+              <input type="radio" name="selectedPlanRadio" value="starter" class="wizard-plan-radio">
+              <div class="wizard-plan-trial-pill">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:12px;height:12px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>۳ ماه اول ۱۰۰٪ رایگان · پرداخت از ماه ۴</span>
+              </div>
+              <div class="wizard-plan-head">
+                <span class="wizard-plan-target">مطب انفرادی و تک‌پزشک</span>
+                <h4 class="wizard-plan-name">طرح پایه (Starter)</h4>
+              </div>
+              <div class="wizard-plan-price-wrap">
+                <div class="wizard-plan-price-amount" id="priceValStarter">۳۹,۰۰۰,۰۰۰</div>
+                <div class="wizard-plan-price-unit">تومان <span id="priceCycleStarter">سالانه</span></div>
+              </div>
+              <div class="wizard-plan-discount-tag" id="priceTagStarter">۱۷٪ تخفیف سالانه (صرفه‌جویی ۶,۶۳۰,۰۰۰ تومان)</div>
+              <div class="wizard-plan-calc-note" id="priceSubStarter">معادل ۳,۲۵۰,۰۰۰ تومان در ماه (۱۷٪ تخفیف نسبت به پرداخت ماهانه ۳,۸۰۲,۵۰۰)</div>
+              <p class="wizard-plan-desc">مناسب مطب‌های انفرادی جهت نوبت‌دهی آنلاین، پرونده الکترونیک سلامت و اتصال مستقیم کارتخوان بانکی.</p>
+            </label>
+
+            <!-- 2. Pro Plan Card (Popular) -->
+            <label class="wizard-plan-card selected popular-plan" id="planCardPro" onclick="selectPlan('pro')">
+              <span class="wizard-popular-badge">پیشنهاد ویژه و پرطرفدار</span>
+              <input type="radio" name="selectedPlanRadio" value="pro" class="wizard-plan-radio" checked>
+              <div class="wizard-plan-trial-pill">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:12px;height:12px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>۳ ماه اول ۱۰۰٪ رایگان · پرداخت از ماه ۴</span>
+              </div>
+              <div class="wizard-plan-head">
+                <span class="wizard-plan-target">مطب پرمراجعه و کلینیک</span>
+                <h4 class="wizard-plan-name">طرح جامع و حرفه‌ای (Pro)</h4>
+              </div>
+              <div class="wizard-plan-price-wrap">
+                <div class="wizard-plan-price-amount" id="priceValPro">۶۹,۰۰۰,۰۰۰</div>
+                <div class="wizard-plan-price-unit">تومان <span id="priceCyclePro">سالانه</span></div>
+              </div>
+              <div class="wizard-plan-discount-tag" id="priceTagPro">۱۷٪ تخفیف سالانه (صرفه‌جویی ۱۱,۷۳۰,۰۰۰ تومان)</div>
+              <div class="wizard-plan-calc-note" id="priceSubPro">معادل ۵,۷۵۰,۰۰۰ تومان در ماه (۱۷٪ تخفیف نسبت به پرداخت ماهانه ۶,۷۲۷,۵۰۰)</div>
+              <p class="wizard-plan-desc">شامل قلم نوری، رضایت‌نامه تبلتی بدون کاغذ، اتوماسیون کامل SMS و حسابداری تسهیم لحظه‌ای سهم پزشک.</p>
+            </label>
+
+            <!-- 3. Enterprise Plan Card -->
+            <label class="wizard-plan-card" id="planCardEnterprise" onclick="selectPlan('enterprise')">
+              <input type="radio" name="selectedPlanRadio" value="enterprise" class="wizard-plan-radio">
+              <div class="wizard-plan-trial-pill">
+                <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="width:12px;height:12px;"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>۳ ماه اول ۱۰۰٪ رایگان · پرداخت از ماه ۴</span>
+              </div>
+              <div class="wizard-plan-head">
+                <span class="wizard-plan-target">درمانگاه، مراکز و بیمارستان</span>
+                <h4 class="wizard-plan-name">پیشرفته سازمانی (Enterprise)</h4>
+              </div>
+              <div class="wizard-plan-price-wrap">
+                <div class="wizard-plan-price-amount" id="priceValEnterprise">۹۹,۰۰۰,۰۰۰</div>
+                <div class="wizard-plan-price-unit">تومان <span id="priceCycleEnterprise">سالانه</span></div>
+              </div>
+              <div class="wizard-plan-discount-tag" id="priceTagEnterprise">۱۷٪ تخفیف سالانه (صرفه‌جویی ۱۶,۸۳۰,۰۰۰ تومان)</div>
+              <div class="wizard-plan-calc-note" id="priceSubEnterprise">معادل ۸,۲۵۰,۰۰۰ تومان در ماه (۱۷٪ تخفیف نسبت به پرداخت ماهانه ۹,۶۵۲,۵۰۰)</div>
+              <p class="wizard-plan-desc">نامحدود پزشک و منشی، تریاژ بالینی، هوش مصنوعی خلاصه پرونده، سرور ابری ایزوله و پشتیبانی VIP ۲۴ ساعته.</p>
+            </label>
+          </div>
+
+          <!-- CRM Capabilities Accordion (Collapsed by Default, Read-Only, No Checkboxes) -->
+          <div class="wizard-crm-accordion" id="wizardCrmAccordion">
+            <button type="button" class="wizard-crm-accordion-toggle" id="crmAccordionToggleBtn" onclick="toggleCrmAccordion()">
+              <div class="wizard-crm-accordion-left">
+                <div class="wizard-crm-icon">
+                  <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <div>
+                  <div class="wizard-crm-title-row">
+                    <h4 class="wizard-crm-title">قابلیت‌های بالینی و ماژول‌های CRM فعال در این پلن</h4>
+                    <span class="wizard-crm-count-badge" id="crmActiveCountBadge">۱۱ ماژول فعال</span>
+                  </div>
+                  <p class="wizard-crm-sub">ماژول‌ها متناسب با پلن انتخابی شما فعال هستند (جهت مشاهده جزئیات کلیک نمایید):</p>
+                </div>
+              </div>
+              <div class="wizard-crm-chevron-wrap">
+                <span class="wizard-crm-chevron-label" id="crmAccordionStateLabel">مشاهده ماژول‌ها</span>
+                <svg class="svg-icon wizard-crm-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </div>
+            </button>
+
+            <div class="wizard-crm-accordion-body" id="wizardCrmAccordionBody" style="display: none;">
+              <div class="wizard-crm-grid" id="wizardCrmGrid">
+                <!-- Module 1: Appointments -->
+                <div class="wizard-crm-item active" data-tiers="starter,pro,enterprise" data-name="نوبت‌دهی ضد تداخل و تقویم هوشمند نوبت‌ها">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>نوبت‌دهی آنلاین و تریاژ ضدتداخل</strong>
+                      <span class="wizard-tier-badge tier-starter">پلن پایه و بالاتر</span>
+                    </div>
+                    <span>رزرو ضدتداخل نوبت، یادآور پیامکی منشی و مدیریت لغو نوبت (No-Show)</span>
+                  </div>
+                </div>
+
+                <!-- Module 2: Queue Routing -->
+                <div class="wizard-crm-item active" data-tiers="starter,pro,enterprise" data-name="مدیریت صف مراجعان و ارسال لوکیشن نشان و بلد">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>مدیریت صف و مسیریابی هوشمند مراجعان</strong>
+                      <span class="wizard-tier-badge tier-starter">پلن پایه و بالاتر</span>
+                    </div>
+                    <span>ارجاع لحظه‌ای از پذیرش به اتاق معاینه و ارسال لوکیشن مطب روی نشان و بلد</span>
+                  </div>
+                </div>
+
+                <!-- Module 3: EMR Core -->
+                <div class="wizard-crm-item active" data-tiers="starter,pro,enterprise" data-name="پرونده الکترونیک سلامت EMR نامحدود">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>پرونده الکترونیک سلامت (EMR)</strong>
+                      <span class="wizard-tier-badge tier-starter">پلن پایه و بالاتر</span>
+                    </div>
+                    <span>ثبت نامحدود شرح‌حال، سوابق درمان، داروها و نسخه الکترونیک تامین اجتماعی</span>
+                  </div>
+                </div>
+
+                <!-- Module 4: POS Sync -->
+                <div class="wizard-crm-item active" data-tiers="starter,pro,enterprise" data-name="اتصال مستقیم دستگاه پوز بانکی به پرونده">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>اتصال مستقیم دستگاه کارتخوان (POS)</strong>
+                      <span class="wizard-tier-badge tier-starter">پلن پایه و بالاتر</span>
+                    </div>
+                    <span>ارسال خودکار مبلغ ویزیت به پوز و صفر شدن خطای دستی تایپ منشی</span>
+                  </div>
+                </div>
+
+                <!-- Module 5: Optical Stylus -->
+                <div class="wizard-crm-item active" data-tiers="pro,enterprise" data-name="قلم نوری دیجیتال و ثبت سریع شرح‌حال">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>قلم نوری دیجیتال و شرح‌حال بدون کیبورد</strong>
+                      <span class="wizard-tier-badge tier-pro">پلن حرفه‌ای و سازمانی</span>
+                    </div>
+                    <span>نگارش یادداشت‌های بالینی با قلم نوری روی تبلت و تسریع ثبت ویزیت تا ۳ دقیقه</span>
+                  </div>
+                </div>
+
+                <!-- Module 6: Tablet Consent -->
+                <div class="wizard-crm-item active" data-tiers="pro,enterprise" data-name="رضایت‌نامه دیجیتال تبلتی بدون کاغذ">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>رضایت‌نامه تبلتی و بایگانی بدون کاغذ</strong>
+                      <span class="wizard-tier-badge tier-pro">پلن حرفه‌ای و سازمانی</span>
+                    </div>
+                    <span>اخذ امضای الکترونیک بیمار روی تبلت قبل از اقدامات بالینی و آرشیو ایمن ابری</span>
+                  </div>
+                </div>
+
+                <!-- Module 7: Physio & Ortho -->
+                <div class="wizard-crm-item active" data-tiers="pro,enterprise" data-name="ماژول تخصصی فیزیوتراپی و ارتوپدی و نقشه اندام">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>ماژول تخصصی فیزیوتراپی و ارتوپدی</strong>
+                      <span class="wizard-tier-badge tier-pro">پلن حرفه‌ای و سازمانی</span>
+                    </div>
+                    <span>نقشه بصری اندام بدن، کنترل دوره جلسات درمانی و ثبت تست‌های EMG/NCV</span>
+                  </div>
+                </div>
+
+                <!-- Module 8: Smart SMS CRM -->
+                <div class="wizard-crm-item active" data-tiers="pro,enterprise" data-name="اتوماسیون پیامکی CRM و باشگاه وفاداری بیماران">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>اتوماسیون پیامکی CRM و باشگاه بیماران</strong>
+                      <span class="wizard-tier-badge tier-pro">پلن حرفه‌ای و سازمانی</span>
+                    </div>
+                    <span>خطوط خدماتی ۱۰۰٪ تحویل، پیامک یادآور، تبریک تولد و بازگردانی مراجعان قبلی</span>
+                  </div>
+                </div>
+
+                <!-- Module 9: Care Instructions SMS -->
+                <div class="wizard-crm-item active" data-tiers="pro,enterprise" data-name="ارسال پیامک مراقبت‌های بعد از عمل و دستورات دارویی">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>پیامک مراقبت‌های بعد از عمل و دستورات دارویی</strong>
+                      <span class="wizard-tier-badge tier-pro">پلن حرفه‌ای و سازمانی</span>
+                    </div>
+                    <span>ارسال خودکار توصیه‌های مراقبتی، رژیم غذایی و هشدارهای دوره نقاهت به موبایل بیمار</span>
+                  </div>
+                </div>
+
+                <!-- Module 10: Split Accounting -->
+                <div class="wizard-crm-item active" data-tiers="pro,enterprise" data-name="حسابداری تسهیم سهم پزشک و مطب و تسویه فوری صندوق">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>حسابداری تسهیم و تفکیک درصد پزشک و کلینیک</strong>
+                      <span class="wizard-tier-badge tier-pro">پلن حرفه‌ای و سازمانی</span>
+                    </div>
+                    <span>محاسبه خودکار سهم پزشک، مواد مصرفی و تسویه فوری صندوق بدون مغایرت</span>
+                  </div>
+                </div>
+
+                <!-- Module 11: Nightly Report -->
+                <div class="wizard-crm-item active" data-tiers="pro,enterprise" data-name="گزارش پیامکی شبانه عملکرد و مالی کلینیک به مدیر">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>گزارش‌گیری شبانه مالی و عملکرد کلینیک به مدیر</strong>
+                      <span class="wizard-tier-badge tier-pro">پلن حرفه‌ای و سازمانی</span>
+                    </div>
+                    <span>ارسال پیامک خلاصه درآمد روز، تعداد ویزیت‌ها و وضعیت صندوق هر شب راس ساعت ۲۲</span>
+                  </div>
+                </div>
+
+                <!-- Module 12: Clinical Triage -->
+                <div class="wizard-crm-item disabled" data-tiers="enterprise" data-name="تریاژ بالینی پیشرفته و هوش مصنوعی خلاصه پرونده">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>تریاژ بالینی پیشرفته و هوش مصنوعی پرونده</strong>
+                      <span class="wizard-tier-badge tier-enterprise">پلن سازمانی</span>
+                    </div>
+                    <span>تفکیک اورژانسی مراجعان و هوش مصنوعی خلاصه‌ساز سیر درمان و سوابق دارویی</span>
+                  </div>
+                </div>
+
+                <!-- Module 13: Dedicated Cloud & 24/7 -->
+                <div class="wizard-crm-item disabled" data-tiers="enterprise" data-name="سرور ابری ایزوله اختصاصی و پشتیبانی VIP ۲۴ ساعته">
+                  <div class="wizard-crm-status-icon">
+                    <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </div>
+                  <div class="wizard-crm-item-info">
+                    <div class="wizard-crm-item-top">
+                      <strong>سرور ابری اختصاصی و پشتیبانی VIP ۲۴/۷</strong>
+                      <span class="wizard-tier-badge tier-enterprise">پلن سازمانی</span>
+                    </div>
+                    <span>دیتابیس ایزوله، اتصال به HIS و PACS تصویربرداری و استقرار تیم پشتیبان فنی</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="wizard-nav-actions">
+            <button type="button" class="wizard-btn-back" onclick="nextWizardStep(2)">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:14px;height:14px;"><polyline points="9 18 15 12 9 6"/></svg>
+              <span>مرحله قبل</span>
+            </button>
+            <button type="button" class="wizard-btn-submit" onclick="nextWizardStep(4)">
+              <span>تکمیل مشخصات پزشک</span>
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 4: Contact Form (Fixed Ergonomics & Zero Overflow) -->
+        <div id="wizardStep4" class="wizard-step" style="display:none;">
+          <div class="wizard-step-header">
+            <span class="wizard-step-badge">گام نهایی: هماهنگی دمو حضوری</span>
+            <span class="wizard-step-percent">۱۰۰٪</span>
+          </div>
+          <h3 class="wizard-step-title">مشخصات پزشک یا نماینده مرکز درمانی</h3>
+          
+          <div style="display:flex; flex-direction:column; gap:16px; margin-bottom:24px; width:100%; box-sizing:border-box;">
+            <div class="wizard-form-group">
+              <label for="docName">نام و نام خانوادگی پزشک / مدیر مرکز:</label>
+              <input type="text" id="docName" class="wizard-input" placeholder="دکتر ..." autocomplete="name" required>
+            </div>
+            <div class="wizard-form-group">
+              <label for="docPhone">شماره همراه (جهت ارسال لینک پرتال و پیامک هماهنگی):</label>
+              <input type="tel" id="docPhone" class="wizard-input" placeholder="۰۹۱۲..." dir="ltr" inputmode="tel" autocomplete="tel" required>
+            </div>
+            <div class="wizard-form-group">
+              <label for="docAddress">شهر و آدرس مطب / کلینیک:</label>
+              <input type="text" id="docAddress" class="wizard-input" placeholder="تهران، خیابان ولیعصر..." autocomplete="street-address">
+            </div>
+          </div>
+
+          <div class="wizard-nav-actions">
+            <button type="button" class="wizard-btn-back" onclick="nextWizardStep(3)">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:14px;height:14px;"><polyline points="9 18 15 12 9 6"/></svg>
+              <span>مرحله قبل</span>
+            </button>
+            <button type="button" class="wizard-btn-submit" onclick="submitWizard()">
+              <span>ثبت و دریافت مشاوره تخصصی رایگان</span>
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Success Result Step -->
+        <div id="wizardStepSuccess" class="wizard-step" style="display:none; text-align:center; padding:28px 12px;">
+          <div class="start-success-icon"><svg class="svg-icon icon-3d" viewBox="4 4 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="start-s-shadow" x="3" y="36" width="42" height="12" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="2.5" /></filter>
+    <filter id="start-s-glow" x="6" y="6" width="36" height="36" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#059669" flood-opacity="0.45" /></filter>
+    <linearGradient id="start-s-grad" x1="8" y1="8" x2="38" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#34D399" /><stop offset="50%" stop-color="#059669" /><stop offset="100%" stop-color="#064E3B" /></linearGradient>
+    <linearGradient id="start-s-gold" x1="12" y1="12" x2="34" y2="34" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#FDE047" /><stop offset="100%" stop-color="#D97706" /></linearGradient>
+  </defs>
+  <ellipse cx="24" cy="39" rx="14" ry="3.5" fill="#022818" opacity="0.32" filter="url(#start-s-shadow)" />
+  <g filter="url(#start-s-glow)">
+    <circle cx="24" cy="22" r="15" fill="url(#start-s-grad)" stroke="#A7F3D0" stroke-width="1.5" />
+    <path d="M16 22L21 27L32 16" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg></div>
+          <h3 style="font-size:22px; font-weight:900; color:var(--text-pure); margin-bottom:10px;">درخواست شما با موفقیت ثبت گردید</h3>
+          <p style="color:var(--text-secondary); line-height:1.85; max-width:540px; margin:0 auto 24px; font-size:14.5px;">
+            اطلاعات شما با موفقیت در پایگاه داده ثبت شد. همکاران بخش پشتیبانی بالینی پزشکآن ظرف حداکثر ۲ ساعت کاری جهت هماهنگی جلسه دمو حضوری و استقرار با شما تماس خواهند گرفت. همچنین می‌توانید هم‌اکنون دموی تعاملی پزشک را بررسی نمایید.
+          </p>
+          <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px;">
+            <a id="wizardLiveDemoBtn" href="https://app.pezeshk-on.ir/demo" target="_blank" rel="noopener noreferrer" class="wizard-btn-submit" style="display:inline-flex; text-decoration:none;">
+              <span>مشاهده دموی زنده پزشکآن (سامانه مطب)</span>
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a href="/" class="wizard-btn-back" style="display:inline-flex; text-decoration:none; padding:12px 24px;">بازگشت به صفحه اصلی</a>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <script>
+    // State management for Wizard
+    const urlParams = new URLSearchParams(window.location.search);
+    const initialUrlPlan = (urlParams.get('plan') || '').toLowerCase();
+
+    let activePlan = ['starter', 'pro', 'enterprise'].includes(initialUrlPlan) ? initialUrlPlan : 'pro';
+    let activeBillingCycle = 'annual';
+
+    const planDisplayNames = {
+      starter: 'طرح پایه مطب (Starter)',
+      pro: 'طرح جامع و حرفه‌ای (Pro)',
+      enterprise: 'سازمانی و مراکز درمانی (Enterprise)'
+    };
+
+    const planPrices = {
+      annual: {
+        starter: {
+          amount: '۳۹,۰۰۰,۰۰۰',
+          cycle: 'سالانه',
+          subnote: 'معادل ۳,۲۵۰,۰۰۰ تومان در ماه (۱۷٪ تخفیف نسبت به پرداخت ماهانه ۳,۸۰۲,۵۰۰)',
+          tag: '۱۷٪ تخفیف سالانه (صرفه‌جویی ۶,۶۳۰,۰۰۰ تومان)'
+        },
+        pro: {
+          amount: '۶۹,۰۰۰,۰۰۰',
+          cycle: 'سالانه',
+          subnote: 'معادل ۵,۷۵۰,۰۰۰ تومان در ماه (۱۷٪ تخفیف نسبت به پرداخت ماهانه ۶,۷۲۷,۵۰۰)',
+          tag: '۱۷٪ تخفیف سالانه (صرفه‌جویی ۱۱,۷۳۰,۰۰۰ تومان)'
+        },
+        enterprise: {
+          amount: '۹۹,۰۰۰,۰۰۰',
+          cycle: 'سالانه',
+          subnote: 'معادل ۸,۲۵۰,۰۰۰ تومان در ماه (۱۷٪ تخفیف نسبت به پرداخت ماهانه ۹,۶۵۲,۵۰۰)',
+          tag: '۱۷٪ تخفیف سالانه (صرفه‌جویی ۱۶,۸۳۰,۰۰۰ تومان)'
+        }
+      },
+      monthly: {
+        starter: {
+          amount: '۳,۸۰۲,۵۰۰',
+          cycle: 'ماهانه',
+          subnote: 'پرداخت ماهانه (بدون تخفیف ۱۷٪ قرارداد سالانه)',
+          tag: ''
+        },
+        pro: {
+          amount: '۶,۷۲۷,۵۰۰',
+          cycle: 'ماهانه',
+          subnote: 'پرداخت ماهانه (بدون تخفیف ۱۷٪ قرارداد سالانه)',
+          tag: ''
+        },
+        enterprise: {
+          amount: '۹,۶۵۲,۵۰۰',
+          cycle: 'ماهانه',
+          subnote: 'پرداخت ماهانه (بدون تخفیف ۱۷٪ قرارداد سالانه)',
+          tag: ''
+        }
+      }
+    };
+
+    function switchBillingCycle(cycle) {
+      activeBillingCycle = cycle;
+      const annualBtn = document.getElementById('wizardBillingAnnualBtn');
+      const monthlyBtn = document.getElementById('wizardBillingMonthlyBtn');
+      if (!annualBtn || !monthlyBtn) return;
+
+      if (cycle === 'annual') {
+        annualBtn.classList.add('active');
+        monthlyBtn.classList.remove('active');
+      } else {
+        annualBtn.classList.remove('active');
+        monthlyBtn.classList.add('active');
+      }
+
+      ['starter', 'pro', 'enterprise'].forEach(pk => {
+        const pData = planPrices[cycle][pk];
+        const cap = pk.charAt(0).toUpperCase() + pk.slice(1);
+        const elAmt = document.getElementById('priceVal' + cap);
+        const elCyc = document.getElementById('priceCycle' + cap);
+        const elSub = document.getElementById('priceSub' + cap);
+        const elTag = document.getElementById('priceTag' + cap);
+        if (elAmt) elAmt.textContent = pData.amount;
+        if (elCyc) elCyc.textContent = pData.cycle;
+        if (elSub) elSub.textContent = pData.subnote;
+        if (elTag) {
+          if (pData.tag) {
+            elTag.style.display = 'inline-flex';
+            elTag.textContent = pData.tag;
+          } else {
+            elTag.style.display = 'none';
+          }
+        }
+      });
+    }
+
+    function toggleCrmAccordion() {
+      const accordion = document.getElementById('wizardCrmAccordion');
+      const body = document.getElementById('wizardCrmAccordionBody');
+      const label = document.getElementById('crmAccordionStateLabel');
+      if (!accordion || !body) return;
+
+      const isOpen = accordion.classList.contains('is-open');
+      if (isOpen) {
+        accordion.classList.remove('is-open');
+        body.style.display = 'none';
+        if (label) label.textContent = 'مشاهده ماژول‌ها';
+      } else {
+        accordion.classList.add('is-open');
+        body.style.display = 'block';
+        if (label) label.textContent = 'بستن لیست ماژول‌ها';
+      }
+    }
+
+    function selectPlan(planKey, isFromUrl = false) {
+      activePlan = planKey;
+
+      // Update Radio Inputs and Card selected class
+      ['starter', 'pro', 'enterprise'].forEach(pk => {
+        const cap = pk.charAt(0).toUpperCase() + pk.slice(1);
+        const card = document.getElementById('planCard' + cap);
+        const radio = document.querySelector('input[name="selectedPlanRadio"][value="' + pk + '"]');
+        if (card) {
+          if (pk === planKey) {
+            card.classList.add('selected');
+            if (radio) radio.checked = true;
+          } else {
+            card.classList.remove('selected');
+            if (radio) radio.checked = false;
+          }
+        }
+      });
+
+      // Update read-only CRM capabilities based on chosen plan
+      const items = document.querySelectorAll('#wizardCrmGrid .wizard-crm-item');
+      let activeCount = 0;
+
+      items.forEach(item => {
+        const tiers = (item.getAttribute('data-tiers') || '').split(',');
+        let isActive = false;
+        if (planKey === 'enterprise') {
+          isActive = true;
+        } else if (planKey === 'pro') {
+          isActive = tiers.includes('starter') || tiers.includes('pro');
+        } else if (planKey === 'starter') {
+          isActive = tiers.includes('starter');
+        }
+
+        const iconWrap = item.querySelector('.wizard-crm-status-icon');
+        if (isActive) {
+          activeCount++;
+          item.classList.add('active');
+          item.classList.remove('disabled');
+          if (iconWrap) {
+            iconWrap.innerHTML = '<svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>';
+          }
+        } else {
+          item.classList.remove('active');
+          item.classList.add('disabled');
+          if (iconWrap) {
+            iconWrap.innerHTML = '<svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>';
+          }
+        }
+      });
+
+      const countBadge = document.getElementById('crmActiveCountBadge');
+      if (countBadge) {
+        const farsiNums = { 4: '۴', 11: '۱۱', 13: '۱۳' };
+        const faCount = farsiNums[activeCount] || activeCount;
+        countBadge.textContent = `${faCount} ماژول فعال`;
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      // Check URL plan param (Flow A vs Flow B)
+      if (initialUrlPlan && planDisplayNames[initialUrlPlan]) {
+        const banner = document.getElementById('wizardPreselectedBanner');
+        const planNameEl = document.getElementById('preselectedPlanName');
+        if (banner && planNameEl) {
+          planNameEl.textContent = planDisplayNames[initialUrlPlan];
+          banner.style.display = 'flex';
+        }
+        selectPlan(initialUrlPlan, true);
+        nextWizardStep(3);
+      } else {
+        // Default to Pro plan (Flow B)
+        selectPlan('pro', false);
+      }
+    });
+
+    function nextWizardStep(stepNum) {
+      for (let i = 1; i <= 4; i++) {
+        const el = document.getElementById('wizardStep' + i);
+        if (el) el.style.display = 'none';
+      }
+      const target = document.getElementById('wizardStep' + stepNum);
+      if (target) target.style.display = 'block';
+
+      const pBar = document.getElementById('wizardProgressBar');
+      const pPercent = document.getElementById('wizardProgressPercent');
+      const pctMap = { 1: '25%', 2: '50%', 3: '75%', 4: '100%' };
+      const pctFaMap = { 1: '۲۵٪', 2: '۵۰٪', 3: '۷۵٪', 4: '۱۰۰٪' };
+      if (pBar) pBar.style.width = pctMap[stepNum] || '25%';
+      if (pPercent) pPercent.innerText = pctFaMap[stepNum] || '۲۵٪';
+
+      window.scrollTo({ top: 120, behavior: 'smooth' });
+    }
+
+    async function submitWizard() {
+      const name = document.getElementById('docName').value.trim();
+      // شماره با ارقام فارسی/عربی هم پذیرفته و به لاتین تبدیل می‌شود
+      const phone = document.getElementById('docPhone').value.trim()
+        .replace(/[۰-۹]/g, d => '۰۱۲۳۴۵۶۷۸۹'.indexOf(d))
+        .replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d))
+        .replace(/[\s\-()]/g, '')
+        .replace(/^(\+98|0098)/, '0');
+      if (!name || !phone) {
+        alert('لطفا نام و شماره همراه را وارد فرمایید.');
+        return;
+      }
+      if (name.length < 2) {
+        alert('لطفاً نام را کامل وارد کنید.');
+        return;
+      }
+      if (!/^09\d{9}$/.test(phone)) {
+        alert('شماره همراه معتبر نیست. نمونه‌ی درست: ۰۹۱۲۱۲۳۴۵۶۷');
+        return;
+      }
+      const submitBtn = document.querySelector('[onclick*="submitWizard"]');
+      if (submitBtn) { if (submitBtn.dataset.busy === '1') return; submitBtn.dataset.busy = '1'; }
+
+      // Collect wizard values
+      const specialtyRadio = document.querySelector('input[name="specialty"]:checked');
+      const specialty = specialtyRadio ? specialtyRadio.value : '';
+
+      const volumeRadio = document.querySelector('input[name="patientsVolume"]:checked');
+      const patientsVolume = volumeRadio ? volumeRadio.value : '';
+
+      // Collect active read-only CRM modules
+      const activeModules = document.querySelectorAll('#wizardCrmGrid .wizard-crm-item.active');
+      const challenges = Array.from(activeModules).map(item => item.getAttribute('data-name') || item.querySelector('strong')?.textContent.trim() || '');
+
+      const clinicAddress = (document.getElementById('docAddress') ? document.getElementById('docAddress').value : '').trim();
+
+      const finalChosenPlan = `${planDisplayNames[activePlan] || activePlan} (${activeBillingCycle === 'annual' ? 'پرداخت سالانه' : 'پرداخت ماهانه'})`;
+
+      const payload = {
+        doctorName: name,
+        mobile: phone,
+        specialty: specialty,
+        patientsVolume: patientsVolume,
+        challenges: challenges,
+        clinicAddress: clinicAddress,
+        chosenPlan: finalChosenPlan
+      };
+
+      // فقط وقتی اطلاعات واقعاً ذخیره شد، پیام موفقیت نشان داده می‌شود
+      let saved = false;
+      let errorMsg = 'ثبت درخواست انجام نشد. لطفاً اتصال اینترنت را بررسی و دوباره تلاش کنید.';
+      try {
+        const res = await fetch('/api/v1/leads/start/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data && data.success) {
+          saved = true;
+          if (data.redirect_url) {
+            const demoBtn = document.getElementById('wizardLiveDemoBtn');
+            if (demoBtn) demoBtn.href = data.redirect_url;
+          }
+        } else if (data && data.error) {
+          errorMsg = data.error;
+        }
+      } catch(e) {
+        console.warn('Leads submit failed:', e);
+      }
+      if (submitBtn) submitBtn.dataset.busy = '0';
+      if (!saved) {
+        alert(errorMsg);
+        return;
+      }
+
+      for (let i = 1; i <= 4; i++) {
+        const el = document.getElementById('wizardStep' + i);
+        if (el) el.style.display = 'none';
+      }
+      const pBar = document.getElementById('wizardProgressBar');
+      if (pBar) pBar.style.width = '100%';
+      document.getElementById('wizardStepSuccess').style.display = 'block';
+      window.scrollTo({ top: 120, behavior: 'smooth' });
+    }
+  </script>
+
+  </main>
+
+  
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+            <div class="footer-brand-emblem">
+              <img src="/pezeshkon-logo.svg?v=20261104" alt="لوگوی پزشکآن PEZESHK-ON" width="38" height="38"/>
+            </div>
+            <div>
+              <h4 style="margin:0; font-size:18px; line-height:1.2;">اکوسیستم سلامت دیجیتال پزشکآن</h4>
+              <span dir="ltr" style="font-family:var(--font-mono); font-size:10.5px; font-weight:800; color:var(--brand-primary); letter-spacing:1.2px;">PEZESHK-ON ECOSYSTEM</span>
+            </div>
+          </div>
+          <p style="color:var(--text-secondary); line-height:1.9; max-width:440px;">
+            پلتفرم پیشرو و دانش‌بنیان مدیریت درمان، پرونده الکترونیک سلامت (EMR)، اتوماسیون مطب و مجله سلامت بالینی. طراحی‌شده با رعایت دقیق‌ترین استانداردهای حریم خصوصی و امنیت داده‌های پزشکی.
+          </p>
+          <div style="margin-top:16px; display:flex; gap:12px; flex-wrap:wrap;">
+            <span style="background:var(--signal-cyan-bg); color:var(--signal-cyan); border:1px solid var(--signal-cyan-border); padding:4px 10px; border-radius:6px; font-size:11.5px; font-weight:700;">تاییدیه نظام پزشکی</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>خدمات و ماژول‌های بالینی</h4>
+          <ul class="footer-links">
+            <li><a href="/packages">پکیج‌ها و تعرفه‌ها</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>آموزش و رسانه سلامت</h4>
+          <ul class="footer-links">
+            <li><a href="/mag">مجله سلامت پزشکآن</a></li>
+            <li><a href="/mag#pillars">دپارتمان‌های ۹‌گانه تخصصی</a></li>
+            <li><a href="/doctors">پزشکان پزشکآن</a></li>
+            <li><a href="/tutorials">راهنما و آموزش سامانه</a></li>
+            <li><a href="/features">قابلیت‌ها و پنل منشی</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>ارتباط و پشتیبانی</h4>
+          <ul class="footer-links">
+            <li><a href="/contact">تماس با مرکز ارتباط پزشکان</a></li>
+            <li><a href="/about">درباره ما و اعضای هیئت علمی</a></li>
+            <li><a href="/start">درخواست دمو و شروع همکاری</a></li>
+            <li><span style="color:var(--text-muted);">تلفن ۲۴ ساعته:</span> <a href="tel:09102626113" style="color:inherit; text-decoration:none;"><strong dir="ltr" style="color:var(--text-pure); font-variant-numeric:tabular-nums;">۰۹۱۰۲۶۲۶۱۱۳</strong></a></li>
+            <li><span style="color:var(--text-muted);">دفتر مرکزی:</span> کرج عظیمیه میدان کوهنورد</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div style="display:flex; align-items:center; flex-wrap:wrap; gap:8px;"><span>© تمامی حقوق مادی و معنوی متعلق به شرکت دانش‌بنیان سلامت دیجیتال پزشکآن است.</span><span style="opacity:0.4;">|</span><span>طراحی شده توسط <a href="https://onsupp.com/" rel="noopener" style="color:var(--brand-primary); font-weight:700; text-decoration:none;" target="_blank">onsupp.com</a></span></div>
+        <div style="display:flex; gap:16px;">
+          <a href="/about">قوانین و محرمانگی PHI</a>
+          <span>•</span>
+          <a href="/contact">سلب مسئولیت پزشکی</a>
+          <span>•</span>
+          <a href="/mag">مجله سلامت بالینی</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+    
+
+  <script src="three.min.js"></script>
+  <script src="gsap.min.js"></script>
+  <script src="lenis.min.js"></script>
+  <script src="/shared.js?v=20261029v20" defer></script>
+</body>
+</html>
