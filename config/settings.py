@@ -62,10 +62,11 @@ SITE_URL = os.environ.get("SITE_URL", "https://pezeshk-on.ir").strip().rstrip("/
 # اتصال به اپ (CRM): آدرس عمومی برای لینک‌ها، و آدرس داخلی برای خواندن API از سمت سرور
 CRM_PUBLIC_URL = os.environ.get("CRM_PUBLIC_URL", "https://app.pezeshk-on.ir").strip().rstrip("/")
 CRM_INTERNAL_URL = os.environ.get("CRM_INTERNAL_URL", CRM_PUBLIC_URL).strip().rstrip("/")
-# محافظ: روی سرور production آدرس لوکال برای اپ مجاز نیست (مثلاً .env لوکال اشتباهاً کپی شده باشد)
-if IS_PRODUCTION and any(h in (CRM_PUBLIC_URL + CRM_INTERNAL_URL) for h in ("localhost", "127.0.0.1", "0.0.0.0")):
+# محافظ: روی سرور production آدرس عمومی اپ (لینک‌هایی که بازدیدکننده می‌بیند) نباید لوکال باشد
+# (مثلاً .env لوکال اشتباهاً کپی شده باشد). CRM_INTERNAL_URL روی همان سرور عمداً 127.0.0.1 است.
+if IS_PRODUCTION and any(h in CRM_PUBLIC_URL for h in ("localhost", "127.0.0.1", "0.0.0.0")):
     from django.core.exceptions import ImproperlyConfigured
-    raise ImproperlyConfigured("CRM_PUBLIC_URL / CRM_INTERNAL_URL نباید در production به localhost اشاره کنند.")
+    raise ImproperlyConfigured("CRM_PUBLIC_URL نباید در production به localhost اشاره کند.")
 CRM_HOST_HEADER = os.environ.get("CRM_HOST_HEADER", "").strip()
 CRM_TIMEOUT = float(os.environ.get("CRM_TIMEOUT", "4") or 4)
 # توکن مشترک با INTERNAL_API_TOKEN اپ: درخواست‌های سایت از سقف درخواست API عمومی اپ معاف می‌شوند

@@ -1,6 +1,6 @@
 /* هیروی صفحهٔ اصلی — صحنهٔ اسکن تیره با شبکهٔ نقطه‌ای، بدن سه‌بعدی و کارت‌های شیشه‌ای */
 .hx-hero {
-  --hx-bg: #0a0b0c;
+  --hx-bg: #07141a;
   --hx-ink: #f1f4f5;
   --hx-dim: rgba(241, 244, 245, 0.62);
   --hx-faint: rgba(241, 244, 245, 0.38);
@@ -33,7 +33,7 @@
   background:
     radial-gradient(60% 70% at 26% 48%, rgba(255, 255, 255, 0.06), transparent 70%),
     radial-gradient(40% 50% at 82% 20%, rgba(79, 203, 209, 0.07), transparent 70%),
-    linear-gradient(180deg, rgba(10, 11, 12, 0.55) 0%, transparent 22%, transparent 78%, var(--hx-bg) 100%);
+    linear-gradient(180deg, rgba(7, 20, 26, 0.55) 0%, transparent 22%, transparent 78%, var(--hx-bg) 100%);
   pointer-events: none;
 }
 
@@ -239,7 +239,7 @@
 }
 .hx-home .site-header-sticky.is-scrolled,
 .hx-home .site-header-sticky.is-pinned {
-  background: rgba(10, 11, 12, 0.72) !important;
+  background: rgba(7, 20, 26, 0.72) !important;
   border-color: rgba(255, 255, 255, 0.08) !important;
   backdrop-filter: blur(18px) saturate(1.2) !important;
   -webkit-backdrop-filter: blur(18px) saturate(1.2) !important;
@@ -309,7 +309,7 @@
 
 /* ══════════ کل صفحهٔ اصلی با همان استایل شیشه‌ای تیره ══════════ */
 .hx-home {
-  --gx-bg: #0a0b0c;
+  --gx-bg: #07141a;
   --gx-ink: #f1f4f5;
   --gx-dim: rgba(241, 244, 245, 0.64);
   --gx-line: rgba(255, 255, 255, 0.1);
@@ -342,10 +342,10 @@
 
 /* متغیرهای تم تیرهٔ سایت در صفحهٔ اصلی: خنثی و فیروزه‌ای، هماهنگ با هیرو و اپ */
 html[data-lock-theme="dark"] {
-  --bg-canvas: #0a0b0c;
+  --bg-canvas: #07141a;
   --bg-surface-primary: rgba(255, 255, 255, 0.05);
-  --bg-surface-secondary: #111315;
-  --bg-surface-elevated: #16191b;
+  --bg-surface-secondary: #0c1b22;
+  --bg-surface-elevated: #11242c;
   --brand-primary: #4fcbd1;
   --brand-primary-light: #8fe3e7;
   --brand-cyan-neon: #4fcbd1;
@@ -374,12 +374,12 @@ html[data-lock-theme="dark"] {
   --shadow-neon-cyan: 0 0 24px rgba(79, 203, 209, 0.16);
   --radial-glow-1: transparent;
   --radial-glow-2: transparent;
-  --ecg-bg: #0a0b0c;
+  --ecg-bg: #07141a;
   --ecg-grid: rgba(79, 203, 209, 0.1);
   --ecg-line: #4fcbd1;
 }
 html[data-lock-theme="dark"], html[data-lock-theme="dark"] body {
-  background-color: #0a0b0c !important;
+  background-color: #07141a !important;
   background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1.4px) !important;
   background-size: 22px 22px !important;
   background-attachment: scroll !important;

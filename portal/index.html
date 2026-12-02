@@ -16,7 +16,7 @@
 <link href="/favicon.ico?v=20261104" rel="alternate icon" type="image/x-icon"/>
 <link href="/apple-touch-icon.png?v=20261104" rel="apple-touch-icon" sizes="180x180"/>
 <link href="/site.webmanifest" rel="manifest"/>
-<meta content="#0a0b0c" name="theme-color"/>
+<meta content="#07141a" name="theme-color"/>
 <!-- Sitemap Reference -->
 <link href="/sitemap.xml" rel="sitemap" title="Sitemap" type="application/xml"/>
 <!-- Open Graph / Facebook -->
@@ -95,8 +95,12 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;800&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet"/>
 <script>document.documentElement.setAttribute('data-theme','dark');</script>
-<link href="/shared.css?v=20261103v43" rel="stylesheet"/>
-<link href="/home3d.css?v=25" rel="stylesheet"/>
+<script>try{history.scrollRestoration='manual'}catch(e){}window.scrollTo(0,0);
+/* کلاس h3-js از همان اولین رسم: کارت‌های ثابت موبایل از اول پنهان‌اند و هنگام اجرای home3d.js همه با هم محو نمی‌شوند.
+   اگر home3d.js اجرا نشد (هیچ کارتی روشن نشد)، کلاس برداشته می‌شود تا محتوا در جریان عادی صفحه دیده شود. */
+(function(r){r.classList.add('h3-js');addEventListener('load',function(){setTimeout(function(){if(!window.__h3run)r.classList.remove('h3-js');},4000);});})(document.documentElement);</script>
+<link href="/shared.css?v=20261103v44" rel="stylesheet"/>
+<link href="/home3d.css?v=52" rel="stylesheet"/>
 </head>
 <body class="h3-home">
 <!-- Header Bar (Pinned when scrolling past Hero) -->
@@ -118,6 +122,7 @@
 </div>
 <!-- Desktop Nav (Axon-Style Role Accordions: مراجعان & پزشکان) -->
 <ul class="main-nav">
+<li><a class="nav-link active" href="/" aria-current="page">صفحه اصلی</a></li>
 <li><a class="nav-link" href="/appointments">نوبت‌دهی مطب</a></li>
 <li><a class="nav-link" href="/mag">مجله سلامت</a></li>
 <!-- 1. فهرست آکاردئونی مراجعان -->
@@ -134,7 +139,7 @@
 </div>
 <div class="nav-dropdown-text">
 <strong>تعرفه‌ها و پلن‌های اشتراک</strong>
-<span>بررسی پلن‌های مدیریت مطب و طرح ۳ ماه رایگان</span>
+<span>مقایسه و انتخاب پلن مطب</span>
 </div>
 </a>
 <a class="nav-dropdown-link" href="/start">
@@ -143,24 +148,23 @@
 </div>
 <div class="nav-dropdown-text">
 <strong>ثبت‌نام و شروع همکاری پزشکان</strong>
-<span>راه‌اندازی رایگان مطب هوشمند در کمتر از ۴۸ ساعت</span>
+<span>راه‌اندازی مطب در کمتر از ۴۸ ساعت</span>
 </div>
 </a>
-<a class="nav-dropdown-link" href="/download?role=doctors">
+<a class="nav-dropdown-link" href="https://app.pezeshk-on.ir/demo">
 <div class="nav-dropdown-icon">
 <svg class="svg-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="3"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg>
 </div>
 <div class="nav-dropdown-text">
-<strong>دموی آنلاین پنل پزشکان</strong>
-<span>مشاهده آنلاین و کار با محیط CRM و پرونده الکترونیک</span>
+<strong>مشاهده دمو</strong>
+<span>کار زنده با پنل پزشکان</span>
 </div>
 </a>
 </div>
 </li>
 <!-- 2.5. فهرست آکاردئونی خدمات تخصصی کلینیکال -->
 <!-- 3. نوبت‌دهی مطب -->
-<!-- 4. تعرفه و پلن‌ها -->
-<li><a class="nav-link" href="/packages">تعرفه و پلن‌ها</a></li>
+<!-- تعرفه و پلن‌ها: زیر «برای پزشکان» رفت -->
 <!-- 5. درباره ما و تماس با ما -->
 <li><a class="nav-link" href="/about">درباره ما</a></li>
 <li><a class="nav-link" href="/contact">ارتباط با ما</a></li>
@@ -168,15 +172,7 @@
 </ul>
 <!-- Header Actions -->
 <div class="header-actions">
-<a class="pez-shell-pill-download pez-shell-pill-demo" href="https://app.pezeshk-on.ir/demo" title="دریافت دموی زنده سامانه ابری پزشکآن">
-<svg class="svg-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" style="width:14px;height:14px;flex-shrink:0;vertical-align:middle;" viewbox="0 0 24 24">
-<rect height="14" rx="2" width="20" x="2" y="3"></rect>
-<line x1="8" x2="16" y1="21" y2="21"></line>
-<line x1="12" x2="12" y1="17" y2="21"></line>
-<polygon fill="currentColor" points="10 7.5 15 10 10 12.5"></polygon>
-</svg>
-<span>دریافت دمو</span>
-</a>
+<!-- دریافت دمو: زیر «برای پزشکان» (مشاهده دمو) رفت -->
 <div class="header-auth-capsule">
 <a class="auth-capsule-btn auth-combined-btn" href="javascript:void(0)" onclick="openLoginNotice('select')" title="ورود و ثبت‌نام در سامانه سلامت پزشکآن">
 <svg class="svg-icon" fill="none" stroke="currentColor" stroke-width="2" style="width:15px;height:15px;" viewbox="0 0 24 24"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"></path><polyline points="10 17 15 12 10 7"></polyline><line x1="15" x2="3" y1="12" y2="12"></line></svg>
@@ -209,13 +205,13 @@
 
   <ul class="h3-dr-list">
     <li><a class="h3-dr-row" href="/appointments">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg>
       <span>نوبت‌دهی مطب</span></a></li>
     <li><a class="h3-dr-row" href="/mag">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg>
       <span>مجلهٔ سلامت</span></a></li>
     <li><a class="h3-dr-row" href="/" aria-current="page">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
       <span>صفحهٔ اصلی</span></a></li>
 
     <li class="drawer-accordion h3-dr-group" id="drawerAccDoctors">
@@ -232,10 +228,10 @@
     </li>
 
     <li><a class="h3-dr-row" href="/about">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 21a8 8 0 0 0-16 0"/><circle cx="10" cy="8" r="5"/><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"/></svg>
       <span>دربارهٔ ما</span></a></li>
     <li><a class="h3-dr-row" href="/contact">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
       <span>ارتباط با ما</span></a></li>
   </ul>
 
@@ -293,7 +289,7 @@
       </nav>
       <div class="h3-clinic h3-reveal">
         <span>پزشک یا مدیر کلینیک هستید؟</span>
-        <a class="h3-btn h3-btn--main" href="/start">ثبت کلینیک</a>
+        <a class="h3-btn h3-btn--main" href="/start">ثبت‌نام و شروع همکاری پزشکان</a>
         <a class="h3-btn" href="https://app.pezeshk-on.ir/demo">دموی زنده</a>
       </div>
     </div>
@@ -436,8 +432,8 @@
 <!-- 08. مجله سلامت (فقط وقتی مقالهٔ منتشرشده هست) -->
 <section class="h3-sec h3-sec--mid" data-stop="mag" id="homeMag" aria-labelledby="h3-mag-title" hidden>
   <div class="h3-wrap">
-    <div class="h3-wide h3-reveal">
-      <div class="h3-mag-head">
+    <div class="h3-wide">
+      <div class="h3-mag-head h3-reveal">
         <h2 class="h3-h2" id="h3-mag-title">مجله سلامت</h2>
         <a class="h3-more" href="/mag">همهٔ مقالات <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></a>
       </div>
@@ -501,9 +497,9 @@
   </footer>
 <script src="/gsap.min.js" defer></script>
 <script src="/lenis.min.js" defer></script>
-<script src="/shared.js?v=20261103v43" defer></script>
+<script src="/shared.js?v=20261103v44" defer></script>
 <script src="/three.min.js" defer></script>
-<script src="/home3d.js?v=17" defer></script>
+<script src="/home3d.js?v=46" defer></script>
 <script src="/home-search.js?v=1" defer></script>
 </body>
 </html>

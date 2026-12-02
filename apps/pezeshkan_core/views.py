@@ -1341,24 +1341,52 @@ def _home_region_doctors(key, picked):
 
 
 def _home_regions_payload():
+    from concurrent.futures import ThreadPoolExecutor
+
     picked = {c.region: [s for s in (c.doctor_slugs or []) if isinstance(s, str) and s][:HOME_REGION_DOCTORS]
               for c in HomeRegionCard.objects.all()}
+    article_fields = (
+        "id", "custom_id", "title", "slug", "image", "image_alt",
+        "summary", "category_name", "tag", "read_time", "home_region", "home_region_order",
+    )
     by_region = {}
-    for a in Article.objects.filter(status="published").exclude(home_region="").order_by("home_region_order", "-id"):
+    for a in Article.objects.filter(status="published").exclude(home_region="").only(*article_fields).order_by("home_region_order", "-id"):
         rows = by_region.setdefault(a.home_region, [])
         if len(rows) < HOME_REGION_ARTICLES:
             rows.append(_home_article_card(a))
+
+    with ThreadPoolExecutor(max_workers=len(HOME_REGIONS) or 6) as pool:
+        futures = {
+            key: pool.submit(_home_region_doctors, key, picked.get(key, []))
+            for key, _ in HOME_REGIONS
+        }
+        doctors_by_key = {key: fut.result() for key, fut in futures.items()}
+
     regions = []
     for key, title in HOME_REGIONS:
         regions.append({
             "key": key,
             "title": title,
             "doctorsUrl": "/doctors?region=" + ",".join(HOME_REGION_APP_REGIONS.get(key, [key])),
-            "doctors": _home_region_doctors(key, picked.get(key, [])),
+            "doctors": doctors_by_key.get(key, []),
             "articles": by_region.get(key, []),
         })
-    latest = [_home_article_card(a) for a in Article.objects.filter(status="published").order_by("-id")[:3]]
+    latest = [_home_article_card(a) for a in Article.objects.filter(status="published").only(*article_fields).order_by("-id")[:3]]
     return {"regions": regions, "latest": latest}
+
+
+def api_home_mag(request):
+    """GET /api/home-mag → ۳ مقالهٔ تازهٔ مجله (سریع، بدون تماس با CRM)."""
+    data = cache.get("api_home_mag")
+    if data is None:
+        article_fields = (
+            "id", "custom_id", "title", "slug", "image", "image_alt",
+            "summary", "category_name", "tag", "read_time",
+        )
+        latest = [_home_article_card(a) for a in Article.objects.filter(status="published").only(*article_fields).order_by("-id")[:3]]
+        data = {"latest": latest}
+        cache.set("api_home_mag", data, 300)
+    return JsonResponse(data)
 
 
 @csrf_exempt
@@ -1387,7 +1415,7 @@ def api_home_regions(request):
         data = cache.get("api_home_regions")
         if data is None:
             data = _home_regions_payload()
-            cache.set("api_home_regions", data, 60)
+            cache.set("api_home_regions", data, 300)
         return JsonResponse(data)
 
     if request.method in ("PUT", "POST"):

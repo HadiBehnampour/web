@@ -215,7 +215,8 @@ def build_doctor(clinic, extra=None, with_slots=True, with_profile=True):
         "pillarSlug": extra.get("pillarSlug") or "",
         "rating": extra.get("rating") if extra.get("reviewsCount") else None,
         "reviewsCount": extra.get("reviewsCount") or 0,
-        "avatar": (lead.get("avatar") if solo else "") or extra.get("avatar") or absolute_app_url(clinic.get("logo_url")),
+        # مطب تک‌پزشک: لوگوی مطب جای عکس پزشک نمی‌نشیند؛ بدون عکس، صفحه آیکن پزشک نشان می‌دهد
+        "avatar": (lead.get("avatar") if solo else "") or extra.get("avatar") or ("" if solo else absolute_app_url(clinic.get("logo_url"))),
         "available": bool(slots),
         "workHours": extra.get("workHours") or "",
         "address": clinic.get("address") or extra.get("address") or "",

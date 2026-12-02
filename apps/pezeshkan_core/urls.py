@@ -61,6 +61,7 @@ urlpatterns = [
     path('api/newsletter-doctors/<str:doc_id>', views.api_newsletter_doctors, name='api_newsletter_doctor_detail'),
     path('api/newsletter-doctors/<str:doc_id>/', views.api_newsletter_doctors, name='api_newsletter_doctor_detail_slash'),
     path('api/home-regions', views.api_home_regions, name='api_home_regions'),
+    path('api/home-mag', views.api_home_mag, name='api_home_mag'),
     path('api/articles/home-region', views.api_article_home_region, name='api_article_home_region'),
     path('api/articles', views.api_articles, name='api_articles'),
     path('api/articles/<str:slug>', views.api_articles, name='api_article_detail'),

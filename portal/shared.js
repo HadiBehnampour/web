@@ -4,15 +4,21 @@
  * ویزارد ۵ مرحله‌ای شروع همکاری و تعاملات ارگونومیک
  */
 
-// 1. Theme Management (Always Pure Light / Day Mode - Locked per specification)
+// 1. Theme Management (Locked on portal pages unless data-allow-theme-toggle is set)
 function initTheme() {
+  if (document.documentElement.hasAttribute('data-allow-theme-toggle')) {
+    return;
+  }
   document.documentElement.setAttribute('data-theme', document.documentElement.getAttribute('data-lock-theme') || 'light');
   try {
     localStorage.setItem('pezeshkan_theme', 'light');
   } catch (e) {}
 }
-// Apply immediately to enforce Day Mode
+// Apply immediately to enforce Day Mode (unless data-allow-theme-toggle is set)
 (function applyInitialTheme() {
+  if (document.documentElement.hasAttribute('data-allow-theme-toggle')) {
+    return;
+  }
   document.documentElement.setAttribute('data-theme', document.documentElement.getAttribute('data-lock-theme') || 'light');
   try {
     localStorage.setItem('pezeshkan_theme', 'light');
@@ -1424,7 +1430,7 @@ function initHeroChoreography() {
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
     // 1. Header enters with animation: slides smoothly down from the top into view
-    if (header) {
+    if (header && !document.body.classList.contains('h3-home')) {   // صفحهٔ اصلی: هدر بدون انیمیشن ورود، از لحظهٔ اول سر جایش است
       tl.from(header, {
         y: -35,
         opacity: 0,
@@ -2447,108 +2453,100 @@ function showClinicalToast(title, desc, type) {
   }, 4500);
 }
 
+// ورود و ثبت‌نام: انتخاب درگاه. مراجعان → پنل جامع بیمار، پزشکان و کلینیک‌ها → پنل مطب.
+// آدرس اپ هنگام سرو با CRM_PUBLIC_URL جایگزین می‌شود (views.apply_app_url)؛ روی لوکال به اپ لوکال می‌رود.
+const PZ_AUTH_LINKS = {
+  patient: 'https://app.pezeshk-on.ir/patient/login',
+  doctor: 'https://app.pezeshk-on.ir/auth',
+};
+const PZ_AUTH_ICONS = {
+  patient: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+  doctor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg>',
+  go: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+};
+let pzAuthLastFocus = null;
+
 function openLoginNotice(type = 'select') {
+  // دکمه‌هایی که نقش را خودشان گفته‌اند (منوی موبایل) مستقیم به درگاه می‌روند
+  if (PZ_AUTH_LINKS[type]) {
+    window.location.href = PZ_AUTH_LINKS[type];
+    return;
+  }
+
   let backdrop = document.getElementById('clinicalAuthModalBackdrop');
   if (!backdrop) {
     backdrop = document.createElement('div');
     backdrop.id = 'clinicalAuthModalBackdrop';
-    backdrop.className = 'clinical-auth-modal-backdrop';
+    backdrop.className = 'pz-auth-backdrop';
     backdrop.addEventListener('click', (e) => {
       if (e.target === backdrop) closeClinicalAuthModal();
     });
     document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeClinicalAuthModal();
+      if (!backdrop.classList.contains('active')) return;
+      if (e.key === 'Escape') { closeClinicalAuthModal(); return; }
+      if (e.key !== 'Tab') return;
+      // فوکوس داخل مودال بماند
+      const items = backdrop.querySelectorAll('a[href], button');
+      if (!items.length) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
     document.body.appendChild(backdrop);
   }
 
   renderClinicalAuthModalContent();
-  requestAnimationFrame(() => {
-    backdrop.classList.add('active');
-  });
+  pzAuthLastFocus = document.activeElement;
+  if (window.lenis) window.lenis.stop();
+  void backdrop.offsetWidth; // حالت بسته یک بار محاسبه شود تا انیمیشن ورود اجرا شود
+  backdrop.classList.add('active');
+  const firstOption = backdrop.querySelector('.pz-auth-opt');
+  if (firstOption) firstOption.focus({ preventScroll: true });
 }
 
 function closeClinicalAuthModal() {
   const backdrop = document.getElementById('clinicalAuthModalBackdrop');
-  if (backdrop) {
-    backdrop.classList.remove('active');
-  }
+  if (!backdrop || !backdrop.classList.contains('active')) return;
+  backdrop.classList.remove('active');
+  if (window.lenis) window.lenis.start();
+  if (pzAuthLastFocus && typeof pzAuthLastFocus.focus === 'function') pzAuthLastFocus.focus({ preventScroll: true });
 }
 
 function renderClinicalAuthModalContent() {
   const backdrop = document.getElementById('clinicalAuthModalBackdrop');
   if (!backdrop) return;
 
-  const selectBody = `
-    <div style="margin-bottom:14px; text-align:center;">
-      <span style="display:inline-flex; align-items:center; gap:6px; font-size:11.5px; font-weight:800; color:var(--brand-primary); background:rgba(0,115,255,0.08); padding:4px 12px; border-radius:9999px;">
-        ورود یکپارچه به سامانه سلامت پزشکآن
-      </span>
-      <h4 style="font-size:17px; font-weight:900; color:var(--text-pure); margin:10px 0 6px;">لطفاً نقش خود را انتخاب نمایید</h4>
-      <p style="font-size:12.5px; color:var(--text-secondary); line-height:1.6; margin:0 auto; max-width:440px;">
-        برای ورود به بخش نوبت‌دهی آنلاین مراجعین، یا ورود به پنل جامع مدیریت مطب و EMR پزشک، درگاه مورد نظر را انتخاب نمایید:
-      </p>
-    </div>
-
-    <div class="auth-role-cards-grid">
-      <!-- Role Card 1: Patient -->
-      <div class="auth-role-card auth-role-card-patient">
-        <div class="auth-role-card-header">
-          <div class="auth-role-card-icon">
-            <svg class="svg-icon" style="width:20px;height:20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          </div>
-          <div>
-            <span class="auth-role-card-badge">مراجعین و بیماران</span>
-            <h5 class="auth-role-card-title">درگاه سلامت و نوبت‌دهی بیمار</h5>
-          </div>
-        </div>
-        <p class="auth-role-card-desc">
-          رزرو نوبت پزشکان متخصص، دریافت نسخه الکترونیک، مشاهده جواب آزمایش‌ها و یادآور دارو.
-        </p>
-        <div style="display:flex; flex-direction:column; gap:8px; margin-top:auto;">
-          <button type="button" onclick="window.location.href='/appointments'" class="btn btn-primary auth-card-btn auth-card-btn-patient" style="padding:9px 12px; font-size:12.5px; gap:7px; min-height:46px; justify-content:center; align-items:center; text-decoration:none; cursor:pointer; border:none; width:100%;">
-            <svg class="svg-icon" style="width:16px;height:16px;flex-shrink:0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="m9 16 2 2 4-4"/></svg>
-            <span style="font-weight:800;">ورود و نوبت‌دهی آنلاین</span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Role Card 2: Doctor -->
-      <div class="auth-role-card auth-role-card-doctor">
-        <div class="auth-role-card-header">
-          <div class="auth-role-card-icon">
-            <svg class="svg-icon" style="width:20px;height:20px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/><path d="M12 11v6"/><path d="M9 14h6"/></svg>
-          </div>
-          <div>
-            <span class="auth-role-card-badge">پزشکان و کلینیک‌ها</span>
-            <h5 class="auth-role-card-title">سامانه مدیریت مطب و پرونده (EMR)</h5>
-          </div>
-        </div>
-        <p class="auth-role-card-desc">
-          پرونده الکترونیک پزشکی، نوبت‌دهی منشی، باشگاه مراجعین، CRM و سامانه مالی ابری.
-        </p>
-        <div style="display:flex; flex-direction:column; gap:8px; margin-top:auto;">
-          <button type="button" onclick="window.location.href='https://app.pezeshk-on.ir/auth'" class="btn btn-primary auth-card-btn auth-card-btn-doctor" style="padding:7px 10px; gap:2px; flex-direction:column; justify-content:center; align-items:center; line-height:1.25; min-height:46px; text-decoration:none; cursor:pointer; border:none; width:100%;">
-            <span style="display:inline-flex; align-items:center; gap:5px; font-weight:800; font-size:12.5px; color:#FFFFFF;">
-              <svg class="svg-icon" style="width:15px;height:15px;flex-shrink:0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
-              <span>ورود به پنل مطب</span>
-            </span>
-            <span style="font-size:10px; opacity:0.88; font-family:monospace; direction:ltr; font-weight:600; color:#E0F2FE; letter-spacing:0.2px;">app.pezeshk-on.ir/auth ↗</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  `;
-
   backdrop.innerHTML = `
-    <div class="clinical-auth-modal" role="dialog" aria-modal="true" aria-label="ورود و ثبت‌نام در سامانه سلامت پزشکآن">
-      <div class="auth-modal-header">
-        <span style="font-size:14px; font-weight:900; color:var(--text-pure);">ورود و ثبت‌نام در سامانه سلامت پزشکآن</span>
-        <button type="button" onclick="closeClinicalAuthModal()" style="background:var(--bg-surface-secondary); border:1px solid var(--glass-border); color:var(--text-secondary); width:32px; height:32px; border-radius:8px; cursor:pointer; display:inline-flex; align-items:center; justify-content:center;" title="بستن" aria-label="بستن">
-          <svg class="svg-icon" style="width:15px;height:15px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-        </button>
+    <div class="pz-auth" role="dialog" aria-modal="true" aria-labelledby="pzAuthTitle">
+      <div class="pz-auth-head">
+        <img class="pz-auth-logo" src="/pezeshkon-logo.svg" alt="" width="30" height="30">
+        <h2 class="pz-auth-title" id="pzAuthTitle">ورود و ثبت‌نام</h2>
+        <button type="button" class="pz-auth-close" onclick="closeClinicalAuthModal()" title="بستن" aria-label="بستن">${PZ_AUTH_ICONS.close}</button>
       </div>
-      ${selectBody}
+      <p class="pz-auth-sub">از کدام درگاه وارد می‌شوید؟</p>
+
+      <div class="pz-auth-list">
+        <a class="pz-auth-opt pz-auth-opt--main" href="${PZ_AUTH_LINKS.patient}">
+          <span class="pz-auth-ico">${PZ_AUTH_ICONS.patient}</span>
+          <span class="pz-auth-text">
+            <strong>مراجعان و بیماران</strong>
+            <span>نوبت‌ها، پرونده و نتایج شما در همهٔ مطب‌ها</span>
+          </span>
+          <span class="pz-auth-go">${PZ_AUTH_ICONS.go}</span>
+        </a>
+        <a class="pz-auth-opt" href="${PZ_AUTH_LINKS.doctor}">
+          <span class="pz-auth-ico">${PZ_AUTH_ICONS.doctor}</span>
+          <span class="pz-auth-text">
+            <strong>پزشکان و کلینیک‌ها</strong>
+            <span>پنل مدیریت مطب، منشی و پرونده الکترونیک</span>
+          </span>
+          <span class="pz-auth-go">${PZ_AUTH_ICONS.go}</span>
+        </a>
+      </div>
+
+      <p class="pz-auth-foot">مطب شما هنوز در پزشکآن نیست؟ <a href="/start">ثبت کلینیک</a></p>
     </div>
   `;
 }
